@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-27T14:56:25+00:00",
- "today": "2026-11-27",
- "fixtures": 132,
+ "generated": "2026-11-28T14:05:47+00:00",
+ "today": "2026-11-28",
+ "fixtures": 120,
  "divisions": 16,
- "market_lines": 10824,
+ "market_lines": 9840,
  "history_matches": 41979,
  "validation": {
   "goals": "no better than league average",
@@ -32,7 +32,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 492
   },
   {
    "div": "D1",
@@ -50,13 +50,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 492
   },
   {
    "div": "D2",
    "train": 2250,
    "skipped": [
-    "Heidenheim v Nurnberg (10 eff. matches)",
     "Braunschweig v Wolfsburg (10 eff. matches)",
     "Magdeburg v Cottbus (10 eff. matches)"
    ],
@@ -69,7 +68,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 410
   },
   {
    "div": "E0",
@@ -87,7 +86,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 656
+   "rows": 574
   },
   {
    "div": "E1",
@@ -102,7 +101,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 984
+   "rows": 902
   },
   {
    "div": "E2",
@@ -149,7 +148,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 492
   },
   {
    "div": "G1",
@@ -182,7 +181,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 738
   },
   {
    "div": "I2",
@@ -212,14 +211,13 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 656
   },
   {
    "div": "P1",
    "train": 2240,
    "skipped": [
-    "Maritimo v Nacional (8 eff. matches)",
-    "Academico Viseu v Alverca (9 eff. matches)"
+    "Academico Viseu v Alverca (8 eff. matches)"
    ],
    "models": [
     "goals",
@@ -260,7 +258,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 738
   },
   {
    "div": "SP2",
@@ -275,7 +273,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 902
+   "rows": 820
   },
   {
    "div": "T1",
@@ -294,7 +292,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 328
   }
  ]
 }

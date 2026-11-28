@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-11-27T14:56:13+00:00",
-  "today": "2026-11-27",
+  "run_at": "2026-11-28T14:05:40+00:00",
+  "today": "2026-11-28",
   "notify": false,
   "errors": [],
   "history_matches": 41979,
   "history_with_closing": 41940,
-  "picks_settled_today": 144,
-  "fixtures_scanned": 150,
+  "picks_settled_today": 0,
+  "fixtures_scanned": 136,
   "divisions_priced": [
     "B1",
     "D1",
@@ -29,31 +29,31 @@
     "E3": "only 0 training matches",
     "EC": "only 0 training matches"
   },
-  "fixtures_skipped_thin_ratings": 18,
+  "fixtures_skipped_thin_ratings": 16,
   "thin_teams": [
     "Academico Viseu (8.5 eff. matches)",
     "Amedspor (9.7 eff. matches)",
-    "Beveren (9.5 eff. matches)",
+    "Beveren (9.4 eff. matches)",
     "Corum (9.7 eff. matches)",
     "Cottbus (9.6 eff. matches)",
     "Coventry (9.0 eff. matches)",
     "Elversberg (8.3 eff. matches)",
-    "Erzurumspor (9.7 eff. matches)",
-    "Heidenheim (9.8 eff. matches)",
+    "Erzurumspor (9.6 eff. matches)",
     "Hull (9.0 eff. matches)",
     "Iraklis (9.0 eff. matches)",
-    "Kalamata (9.0 eff. matches)"
+    "Kalamata (9.0 eff. matches)",
+    "Le Mans (9.0 eff. matches)"
   ],
-  "implausible_edges_rejected": 31,
+  "implausible_edges_rejected": 29,
   "implausible_examples": [
     "Sunderland v Tottenham (E0) H edge +49%",
     "Everton v Liverpool (E0) H edge +27%",
-    "Southampton v Middlesbrough (E1) H edge +31%",
     "Preston v Norwich (E1) H edge +38%",
     "Stockport v Leyton Orient (E2) A edge +29%",
     "Luton v Oxford (E2) A edge +34%",
     "Leicester v Mansfield (E2) A edge +41%",
-    "Bromley v Burton (E2) A edge +25%"
+    "Bromley v Burton (E2) A edge +25%",
+    "Paris SG v Lorient (F1) D edge +28%"
   ],
   "qualifying_picks": [
     {
@@ -62,12 +62,12 @@
       "fixture": "Guimaraes v Estrela",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.24919199687152815,
+      "p_model": 0.24920835788417667,
       "odds_available": 5.0,
       "devigged_market_p": 0.17537295675663045,
-      "edge_pct": 24.595998435764077,
-      "lam": 1.6262541733217208,
-      "mu": 1.0160255233971676
+      "edge_pct": 24.60417894208833,
+      "lam": 1.62616409037208,
+      "mu": 1.0160302733164914
     },
     {
       "kickoff": "2026-11-28",
@@ -75,12 +75,12 @@
       "fixture": "Stevenage v Blackpool",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6227056576080574,
+      "p_model": 0.6226769004924138,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 24.541131521611483,
-      "lam": 1.312818752359848,
-      "mu": 0.8872117844230712
+      "edge_pct": 24.53538009848275,
+      "lam": 1.3128544814983203,
+      "mu": 0.8872833013768527
     },
     {
       "kickoff": "2026-11-29",
@@ -88,12 +88,12 @@
       "fixture": "Como v Juventus",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6225515631377281,
+      "p_model": 0.6225087883050036,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 24.510312627545616,
-      "lam": 1.175721704966406,
-      "mu": 1.0248833102043389
+      "edge_pct": 24.50175766100071,
+      "lam": 1.1758034276707914,
+      "mu": 1.0249611196244286
     },
     {
       "kickoff": "2026-11-30",
@@ -101,38 +101,12 @@
       "fixture": "Casa Pia v Sp Braga",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.1773715276153472,
+      "p_model": 0.17742330732072828,
       "odds_available": 7.0,
       "devigged_market_p": 0.11995020254412952,
-      "edge_pct": 24.16006933074304,
-      "lam": 0.7548827567979342,
-      "mu": 1.6810387470695856
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "D1",
-      "fixture": "Werder Bremen v M'gladbach",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.26024901221415286,
-      "odds_available": 4.75,
-      "devigged_market_p": 0.19419514732909723,
-      "edge_pct": 23.618280801722612,
-      "lam": 1.7363739469531245,
-      "mu": 1.1956732904328216
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "B1",
-      "fixture": "Oud-Heverlee Leuven v Kortrijk",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5745974254625597,
-      "odds_available": 2.15,
-      "devigged_market_p": 0.43717277486910994,
-      "edge_pct": 23.538446474450314,
-      "lam": 1.489929078157139,
-      "mu": 0.8913894215742312
+      "edge_pct": 24.196315124509795,
+      "lam": 0.7550072816517913,
+      "mu": 1.6808722151402142
     },
     {
       "kickoff": "2026-11-29",
@@ -140,12 +114,12 @@
       "fixture": "St. Gilloise v Gent",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.593693787203651,
+      "p_model": 0.5936508458009586,
       "odds_available": 2.08,
       "devigged_market_p": 0.4540682414698162,
-      "edge_pct": 23.488307738359392,
-      "lam": 1.652035365748122,
-      "mu": 0.6568159394671049
+      "edge_pct": 23.47937592659939,
+      "lam": 1.6520580465148758,
+      "mu": 0.6569553802969212
     },
     {
       "kickoff": "2026-11-28",
@@ -153,12 +127,12 @@
       "fixture": "Dundee United v St Johnstone",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4669511634084037,
+      "p_model": 0.466940417299069,
       "odds_available": 2.63,
       "devigged_market_p": 0.36319612590799033,
-      "edge_pct": 22.80815597641017,
-      "lam": 1.7269087371639724,
-      "mu": 1.0836095183379777
+      "edge_pct": 22.805329749655144,
+      "lam": 1.7269099649473256,
+      "mu": 1.0836535077209957
     },
     {
       "kickoff": "2026-11-28",
@@ -166,12 +140,12 @@
       "fixture": "Aberdeen v Dundee",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.3139238506459792,
+      "p_model": 0.3139193972439125,
       "odds_available": 3.9,
       "devigged_market_p": 0.23672787003845927,
-      "edge_pct": 22.430301751931903,
-      "lam": 1.525330788825216,
-      "mu": 1.2445234060861623
+      "edge_pct": 22.428564925125862,
+      "lam": 1.5253676711803152,
+      "mu": 1.2445295162629637
     },
     {
       "kickoff": "2026-11-28",
@@ -179,12 +153,12 @@
       "fixture": "Elche v Ath Madrid",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.2560448362268689,
+      "p_model": 0.2560519121986886,
       "odds_available": 4.75,
       "devigged_market_p": 0.19430446841408638,
-      "edge_pct": 21.621297207762737,
-      "lam": 1.1125137197438424,
-      "mu": 1.6589350332106998
+      "edge_pct": 21.6246582943771,
+      "lam": 1.1125910615815315,
+      "mu": 1.658828525122787
     },
     {
       "kickoff": "2026-11-29",
@@ -192,12 +166,12 @@
       "fixture": "Hearts v Celtic",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3367322059449104,
+      "p_model": 0.33675136740582057,
       "odds_available": 3.6,
       "devigged_market_p": 0.2562878743900293,
-      "edge_pct": 21.223594140167744,
-      "lam": 1.4807876869383825,
-      "mu": 1.7146896738068615
+      "edge_pct": 21.230492266095414,
+      "lam": 1.480831531088624,
+      "mu": 1.7146428027381302
     },
     {
       "kickoff": "2026-11-29",
@@ -205,12 +179,12 @@
       "fixture": "Eyupspor v Buyuksehyr",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.19374282907847726,
+      "p_model": 0.19379285610068858,
       "odds_available": 6.25,
       "devigged_market_p": 0.13180254586400103,
-      "edge_pct": 21.089268174048282,
-      "lam": 1.0042225471539032,
-      "mu": 1.8900297697458368
+      "edge_pct": 21.12053506293037,
+      "lam": 1.0043626313912737,
+      "mu": 1.8898829126697851
     },
     {
       "kickoff": "2026-11-29",
@@ -218,25 +192,12 @@
       "fixture": "Auxerre v Marseille",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3361378696067394,
+      "p_model": 0.3361546007814392,
       "odds_available": 3.6,
       "devigged_market_p": 0.25972890230417867,
-      "edge_pct": 21.009633058426203,
-      "lam": 1.5166581817510951,
-      "mu": 1.7207838799806545
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "I1",
-      "fixture": "Venezia v Bologna",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.5012707403830766,
-      "odds_available": 2.4,
-      "devigged_market_p": 0.40023824440045747,
-      "edge_pct": 20.304977691938376,
-      "lam": 1.1396514601284695,
-      "mu": 1.6718582913794584
+      "edge_pct": 21.01565628131812,
+      "lam": 1.5166974164378093,
+      "mu": 1.720741735737642
     },
     {
       "kickoff": "2026-11-29",
@@ -244,25 +205,12 @@
       "fixture": "Modena v Padova",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5717064899493184,
+      "p_model": 0.5716931596863641,
       "odds_available": 2.1,
       "devigged_market_p": 0.4473684210526316,
-      "edge_pct": 20.05836288935687,
-      "lam": 1.6926216620412315,
-      "mu": 0.6997406595960591
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "D2",
-      "fixture": "Bochum v Darmstadt",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.26663252812785465,
-      "odds_available": 4.5,
-      "devigged_market_p": 0.19600950434516184,
-      "edge_pct": 19.9846376575346,
-      "lam": 1.5403788993547944,
-      "mu": 1.1090183208150457
+      "edge_pct": 20.055563534136468,
+      "lam": 1.6925775551341473,
+      "mu": 0.6998357227672235
     },
     {
       "kickoff": "2026-11-28",
@@ -270,12 +218,12 @@
       "fixture": "Inter v Genoa",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.11924414731571745,
+      "p_model": 0.11926851147364498,
       "odds_available": 10.0,
       "devigged_market_p": 0.08401654245928387,
-      "edge_pct": 19.24414731571744,
-      "lam": 2.350702588147855,
-      "mu": 0.8410940916749188
+      "edge_pct": 19.268511473644967,
+      "lam": 2.3505628538656897,
+      "mu": 0.841167225936806
     },
     {
       "kickoff": "2026-11-28",
@@ -283,12 +231,12 @@
       "fixture": "Mainz v Union Berlin",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.19872225149667103,
+      "p_model": 0.19874082539951207,
       "odds_available": 6.0,
       "devigged_market_p": 0.15070725882589417,
-      "edge_pct": 19.23335089800262,
-      "lam": 1.9742794821947711,
-      "mu": 1.0724119767295135
+      "edge_pct": 19.244495239707238,
+      "lam": 1.9742495105811444,
+      "mu": 1.0724877365565808
     },
     {
       "kickoff": "2026-11-28",
@@ -296,12 +244,12 @@
       "fixture": "Paris SG v Lorient",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4331144936039336,
+      "p_model": 0.43308191001096896,
       "odds_available": 2.75,
       "devigged_market_p": 0.3436754176610979,
-      "edge_pct": 19.106485741081734,
-      "lam": 2.155093409595274,
-      "mu": 0.8009614381491773
+      "edge_pct": 19.097525253016467,
+      "lam": 2.1551309290576284,
+      "mu": 0.8010672761118672
     },
     {
       "kickoff": "2026-11-28",
@@ -309,12 +257,12 @@
       "fixture": "Eibar v Burgos",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2646539015481018,
+      "p_model": 0.26465861831715876,
       "odds_available": 4.5,
       "devigged_market_p": 0.19975306161395145,
-      "edge_pct": 19.094255696645824,
-      "lam": 1.141130008799688,
-      "mu": 0.8273534642622212
+      "edge_pct": 19.096378242721435,
+      "lam": 1.141208244477103,
+      "mu": 0.8274150823741904
     },
     {
       "kickoff": "2026-11-28",
@@ -322,12 +270,12 @@
       "fixture": "West Brom v Bristol City",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.22678409427697813,
+      "p_model": 0.2267946094658109,
       "odds_available": 5.25,
       "devigged_market_p": 0.17095839569494997,
-      "edge_pct": 19.061649495413512,
-      "lam": 1.58489399802517,
-      "mu": 0.9617944788646623
+      "edge_pct": 19.06716996955071,
+      "lam": 1.5848672557969148,
+      "mu": 0.961819265099221
     },
     {
       "kickoff": "2026-11-28",
@@ -335,12 +283,12 @@
       "fixture": "PSV Eindhoven v Go Ahead Eagles",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.1078455301229614,
+      "p_model": 0.10786794592724488,
       "odds_available": 11.0,
       "devigged_market_p": 0.07383660340483852,
-      "edge_pct": 18.630083135257536,
-      "lam": 3.121291538236032,
-      "mu": 1.1899164759102172
+      "edge_pct": 18.65474051996938,
+      "lam": 3.121065113648811,
+      "mu": 1.1899644516866403
     },
     {
       "kickoff": "2026-11-28",
@@ -348,25 +296,12 @@
       "fixture": "Leicester v Mansfield",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4531697628342787,
+      "p_model": 0.45318067716830857,
       "odds_available": 2.6,
       "devigged_market_p": 0.3627450980392157,
-      "edge_pct": 17.824138336912455,
-      "lam": 1.6699153856221625,
-      "mu": 1.1990891100692391
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "F1",
-      "fixture": "Brest v Paris FC",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.34638186343698235,
-      "odds_available": 3.4,
-      "devigged_market_p": 0.27707868731301183,
-      "edge_pct": 17.769833568574,
-      "lam": 1.361046808917954,
-      "mu": 1.4601788370291948
+      "edge_pct": 17.826976063760224,
+      "lam": 1.6698146775375209,
+      "mu": 1.1991430910119645
     },
     {
       "kickoff": "2026-11-30",
@@ -374,12 +309,12 @@
       "fixture": "Lecce v Atalanta",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5115123959302446,
+      "p_model": 0.5115076400159038,
       "odds_available": 2.3,
       "devigged_market_p": 0.413265306122449,
-      "edge_pct": 17.64785106395623,
-      "lam": 0.9649739479897127,
-      "mu": 1.6626716872596485
+      "edge_pct": 17.64675720365785,
+      "lam": 0.9650733752365079,
+      "mu": 1.66259132653349
     },
     {
       "kickoff": "2026-11-29",
@@ -387,12 +322,12 @@
       "fixture": "Cadiz v Cordoba",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3794589770932144,
+      "p_model": 0.3794708333428609,
       "odds_available": 3.1,
       "devigged_market_p": 0.2987270606739834,
-      "edge_pct": 17.632282898896467,
-      "lam": 1.4650986138194044,
-      "mu": 1.4521026634820882
+      "edge_pct": 17.635958336286883,
+      "lam": 1.465099996302966,
+      "mu": 1.4520444122079823
     },
     {
       "kickoff": "2026-11-28",
@@ -400,12 +335,12 @@
       "fixture": "Malaga v Ath Bilbao",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5876695060775446,
+      "p_model": 0.5876269869624601,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 17.53390121550893,
-      "lam": 0.9304599598315768,
-      "mu": 1.40116815547879
+      "edge_pct": 17.525397392492014,
+      "lam": 0.9307150805406205,
+      "mu": 1.4010740669532828
     },
     {
       "kickoff": "2026-11-29",
@@ -413,12 +348,12 @@
       "fixture": "Toulouse v Rennes",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.46039864294789773,
+      "p_model": 0.4603883959053481,
       "odds_available": 2.55,
       "devigged_market_p": 0.3734233883632737,
-      "edge_pct": 17.401653951713914,
-      "lam": 1.8758812435153194,
-      "mu": 1.5066512624302957
+      "edge_pct": 17.399040955863754,
+      "lam": 1.8758121680841942,
+      "mu": 1.5066259340032195
     },
     {
       "kickoff": "2026-11-29",
@@ -426,12 +361,12 @@
       "fixture": "Aris v Olympiakos",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.3338391243460878,
+      "p_model": 0.3338402842205682,
       "odds_available": 3.5,
       "devigged_market_p": 0.25892915970741237,
-      "edge_pct": 16.84369352113073,
-      "lam": 0.7978102120134875,
-      "mu": 1.3303676162113154
+      "edge_pct": 16.84409947719887,
+      "lam": 0.7980391286729026,
+      "mu": 1.3302977908961737
     },
     {
       "kickoff": "2026-11-28",
@@ -439,12 +374,12 @@
       "fixture": "Valladolid v Sociedad B",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2593827828814247,
+      "p_model": 0.25938880933643343,
       "odds_available": 4.5,
       "devigged_market_p": 0.19808537562944006,
-      "edge_pct": 16.722252296641106,
-      "lam": 1.6138154108215212,
-      "mu": 1.1002535879848185
+      "edge_pct": 16.724964201395043,
+      "lam": 1.6137937613112878,
+      "mu": 1.1002643394734701
     },
     {
       "kickoff": "2026-11-29",
@@ -452,12 +387,12 @@
       "fixture": "Antwerp v Anderlecht",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.34282121206709687,
+      "p_model": 0.34284577730936416,
       "odds_available": 3.4,
       "devigged_market_p": 0.27054761007025335,
-      "edge_pct": 16.559212102812925,
-      "lam": 1.3308730826114652,
-      "mu": 1.493497797213177
+      "edge_pct": 16.56756428518382,
+      "lam": 1.330930590128293,
+      "mu": 1.4934439292503494
     },
     {
       "kickoff": "2026-11-28",
@@ -465,12 +400,12 @@
       "fixture": "Carrarese v Juve Stabia",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6471466445204536,
+      "p_model": 0.6471174170488976,
       "odds_available": 1.8,
       "devigged_market_p": 0.5263157894736842,
-      "edge_pct": 16.48639601368165,
-      "lam": 1.1885413589047717,
-      "mu": 0.9206629228494351
+      "edge_pct": 16.481135068801578,
+      "lam": 1.1886084320023789,
+      "mu": 0.9207041429674088
     },
     {
       "kickoff": "2026-11-29",
@@ -478,12 +413,12 @@
       "fixture": "Arsenal v Man City",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5536897935655374,
+      "p_model": 0.5536334860212576,
       "odds_available": 2.1,
       "devigged_market_p": 0.4516971279373368,
-      "edge_pct": 16.27485664876285,
-      "lam": 1.4604466907053442,
-      "mu": 1.0011954887687582
+      "edge_pct": 16.263032064464113,
+      "lam": 1.4605070924424506,
+      "mu": 1.0013529752912784
     },
     {
       "kickoff": "2026-11-29",
@@ -491,12 +426,12 @@
       "fixture": "OFI Crete v Levadeiakos",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.5393965077938504,
+      "p_model": 0.5393725469918298,
       "odds_available": 2.15,
       "devigged_market_p": 0.43717277486910994,
-      "edge_pct": 15.970249175677843,
-      "lam": 1.5720360391886943,
-      "mu": 1.2652934905061564
+      "edge_pct": 15.965097603243406,
+      "lam": 1.5719755039545005,
+      "mu": 1.2652524138897872
     },
     {
       "kickoff": "2026-11-28",
@@ -504,12 +439,12 @@
       "fixture": "Betis v Vallecano",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.48676596815707385,
+      "p_model": 0.48677018723817955,
       "odds_available": 2.38,
       "devigged_market_p": 0.39746835443037976,
-      "edge_pct": 15.85030042138358,
-      "lam": 1.7139154052825298,
-      "mu": 1.0141897568816327
+      "edge_pct": 15.85130456268673,
+      "lam": 1.7138696336665518,
+      "mu": 1.014218176497416
     },
     {
       "kickoff": "2026-11-28",
@@ -517,12 +452,12 @@
       "fixture": "Millwall v Burnley",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.5372209691934995,
+      "p_model": 0.5371920677457243,
       "odds_available": 2.15,
       "devigged_market_p": 0.44102121360982666,
-      "edge_pct": 15.502508376602385,
-      "lam": 1.8819610194475396,
-      "mu": 1.1726884130848139
+      "edge_pct": 15.496294565330704,
+      "lam": 1.8818346205307703,
+      "mu": 1.1726911618699576
     },
     {
       "kickoff": "2026-11-30",
@@ -530,12 +465,12 @@
       "fixture": "Espanol v Getafe",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.7528079590883767,
+      "p_model": 0.7527470784338165,
       "odds_available": 1.53,
       "devigged_market_p": 0.6203473945409429,
-      "edge_pct": 15.179617740521634,
-      "lam": 1.0555526978907124,
-      "mu": 0.6611490883765478
+      "edge_pct": 15.17030300037392,
+      "lam": 1.0556623927882376,
+      "mu": 0.6612693604983704
     },
     {
       "kickoff": "2026-11-29",
@@ -543,12 +478,12 @@
       "fixture": "Standard v Club Brugge",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.21907907790876652,
+      "p_model": 0.21911871625400378,
       "odds_available": 5.25,
       "devigged_market_p": 0.1706531261311685,
-      "edge_pct": 15.016515902102423,
-      "lam": 1.1420742552783,
-      "mu": 1.9840197745017527
+      "edge_pct": 15.037326033351995,
+      "lam": 1.1421808276778544,
+      "mu": 1.9838962282656476
     },
     {
       "kickoff": "2026-11-30",
@@ -556,12 +491,12 @@
       "fixture": "Goztep v Trabzonspor",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.36943673445339215,
+      "p_model": 0.3694719153730741,
       "odds_available": 3.1,
       "devigged_market_p": 0.2901605233252205,
-      "edge_pct": 14.52538768055156,
-      "lam": 1.4837147106382684,
-      "mu": 1.5077898328679848
+      "edge_pct": 14.536293765652974,
+      "lam": 1.4837866108808704,
+      "mu": 1.5077011983935527
     },
     {
       "kickoff": "2026-11-29",
@@ -569,12 +504,12 @@
       "fixture": "Almeria v Sp Gijon",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.22897607344876902,
+      "p_model": 0.22898856650353502,
       "odds_available": 5.0,
       "devigged_market_p": 0.17637627359442937,
-      "edge_pct": 14.488036724384523,
-      "lam": 1.937283226789594,
-      "mu": 1.1768305350136312
+      "edge_pct": 14.494283251767515,
+      "lam": 1.9371807282392137,
+      "mu": 1.1768227997927696
     },
     {
       "kickoff": "2026-11-28",
@@ -582,12 +517,12 @@
       "fixture": "Man United v Brentford",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.35220788826032945,
+      "p_model": 0.3521939580668073,
       "odds_available": 3.25,
       "devigged_market_p": 0.29136082031835125,
-      "edge_pct": 14.467563684607065,
-      "lam": 1.685576892795534,
-      "mu": 1.5671431298748786
+      "edge_pct": 14.463036371712379,
+      "lam": 1.6855431354928436,
+      "mu": 1.5670527095154645
     },
     {
       "kickoff": "2026-11-28",
@@ -595,25 +530,12 @@
       "fixture": "Holstein Kiel v Kaiserslautern",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5469889638793521,
+      "p_model": 0.5469776529141062,
       "odds_available": 2.08,
       "devigged_market_p": 0.4540682414698162,
-      "edge_pct": 13.773704486905247,
-      "lam": 1.2693925635901802,
-      "mu": 1.2182423030572302
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "SP1",
-      "fixture": "Levante v Santander",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.5684069410205452,
-      "odds_available": 2.0,
-      "devigged_market_p": 0.478690055735841,
-      "edge_pct": 13.681388204109046,
-      "lam": 2.4532375977540397,
-      "mu": 1.5641332048828118
+      "edge_pct": 13.771351806134092,
+      "lam": 1.2694341755363516,
+      "mu": 1.2182446781823544
     },
     {
       "kickoff": "2026-11-29",
@@ -621,25 +543,12 @@
       "fixture": "For Sittard v Heerenveen",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.283865347459842,
+      "p_model": 0.2838887682967569,
       "odds_available": 4.0,
       "devigged_market_p": 0.23415739108782244,
-      "edge_pct": 13.546138983936796,
-      "lam": 1.2431027737349132,
-      "mu": 1.6353568388218707
-    },
-    {
-      "kickoff": "2026-11-28",
-      "league": "E2",
-      "fixture": "Wycombe v Bradford",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5816740497890656,
-      "odds_available": 1.95,
-      "devigged_market_p": 0.48684210526315796,
-      "edge_pct": 13.426439708867788,
-      "lam": 1.2063187216830955,
-      "mu": 1.1480527697940266
+      "edge_pct": 13.555507318702764,
+      "lam": 1.2431648210714472,
+      "mu": 1.6353133068184884
     },
     {
       "kickoff": "2026-11-28",
@@ -647,12 +556,25 @@
       "fixture": "Frosinone v Parma",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.20620122247611758,
+      "p_model": 0.2062237451410011,
       "odds_available": 5.5,
       "devigged_market_p": 0.1648657295986681,
-      "edge_pct": 13.410672361864663,
-      "lam": 2.055560140910741,
-      "mu": 1.2353824973191805
+      "edge_pct": 13.42305982755061,
+      "lam": 2.0552543369400884,
+      "mu": 1.23538888276478
+    },
+    {
+      "kickoff": "2026-11-28",
+      "league": "E2",
+      "fixture": "Wycombe v Bradford",
+      "market": "over_under",
+      "selection": "UNDER",
+      "p_model": 0.5816488369011132,
+      "odds_available": 1.95,
+      "devigged_market_p": 0.48684210526315796,
+      "edge_pct": 13.421523195717079,
+      "lam": 1.2063976086235972,
+      "mu": 1.148069689739846
     },
     {
       "kickoff": "2026-11-29",
@@ -660,12 +582,12 @@
       "fixture": "Atromitos v Panathinaikos",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5669326565446151,
+      "p_model": 0.5669134698097887,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 13.386531308923022,
-      "lam": 0.9224557811151296,
-      "mu": 1.4881802909514774
+      "edge_pct": 13.382693961957749,
+      "lam": 0.922662736170328,
+      "mu": 1.4880469041871234
     },
     {
       "kickoff": "2026-11-28",
@@ -673,12 +595,12 @@
       "fixture": "St Mirren v Kilmarnock",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.3538522699756201,
+      "p_model": 0.3538424677464612,
       "odds_available": 3.2,
       "devigged_market_p": 0.2920311790372088,
-      "edge_pct": 13.232726392198435,
-      "lam": 1.4388377523349698,
-      "mu": 1.3384975680638778
+      "edge_pct": 13.229589678867605,
+      "lam": 1.4388764954526712,
+      "mu": 1.3384859374179603
     },
     {
       "kickoff": "2026-11-28",
@@ -686,25 +608,12 @@
       "fixture": "Blackburn v Charlton",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.628613177055269,
+      "p_model": 0.6285787311440101,
       "odds_available": 1.8,
       "devigged_market_p": 0.5263157894736842,
-      "edge_pct": 13.15037186994843,
-      "lam": 1.2499379055769204,
-      "mu": 0.9280825660992961
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "SP2",
-      "fixture": "Leganes v Sabadell",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.34738231094354194,
-      "odds_available": 3.25,
-      "devigged_market_p": 0.2837104040476444,
-      "edge_pct": 12.899251056651128,
-      "lam": 1.03611753451449,
-      "mu": 1.0306380100299162
+      "edge_pct": 13.144171605921828,
+      "lam": 1.249996115906428,
+      "mu": 0.9281525736619258
     },
     {
       "kickoff": "2026-11-28",
@@ -712,12 +621,12 @@
       "fixture": "Volos NFC v Asteras Tripolis",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.3400521148010645,
+      "p_model": 0.3400337747988162,
       "odds_available": 3.3,
       "devigged_market_p": 0.27736787808684465,
-      "edge_pct": 12.217197884351272,
-      "lam": 1.1755444636621044,
-      "mu": 1.0784190188408027
+      "edge_pct": 12.211145683609349,
+      "lam": 1.1756601878220516,
+      "mu": 1.0784373521628579
     },
     {
       "kickoff": "2026-11-28",
@@ -725,12 +634,12 @@
       "fixture": "QPR v Sheffield United",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.3201249674956023,
+      "p_model": 0.3201216810706055,
       "odds_available": 3.5,
       "devigged_market_p": 0.26561129066386113,
-      "edge_pct": 12.04373862346082,
-      "lam": 1.4669135406699745,
-      "mu": 1.2505141446956984
+      "edge_pct": 12.042588374711926,
+      "lam": 1.466915831712447,
+      "mu": 1.2505017398073741
     },
     {
       "kickoff": "2026-11-30",
@@ -738,12 +647,12 @@
       "fixture": "Cagliari v Milan",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.22374296374674615,
+      "p_model": 0.22377244918156647,
       "odds_available": 5.0,
       "devigged_market_p": 0.1837685064055864,
-      "edge_pct": 11.87148187337308,
-      "lam": 0.9481758600777017,
-      "mu": 1.622301896744088
+      "edge_pct": 11.886224590783234,
+      "lam": 0.9482640911514837,
+      "mu": 1.622250467209845
     },
     {
       "kickoff": "2026-11-29",
@@ -751,25 +660,12 @@
       "fixture": "Mallorca v Castellon",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.3595724856147748,
+      "p_model": 0.3595754986879202,
       "odds_available": 3.1,
       "devigged_market_p": 0.2998066756415523,
-      "edge_pct": 11.467470540580194,
-      "lam": 1.2068089746843127,
-      "mu": 1.1973821198032244
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "E0",
-      "fixture": "Nott'm Forest v Chelsea",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.46408712751392683,
-      "odds_available": 2.4,
-      "devigged_market_p": 0.39418099716333355,
-      "edge_pct": 11.380910603342432,
-      "lam": 1.6430745389979216,
-      "mu": 1.223891963519734
+      "edge_pct": 11.468404593255265,
+      "lam": 1.2068576909222277,
+      "mu": 1.197430016804947
     },
     {
       "kickoff": "2026-11-29",
@@ -777,12 +673,12 @@
       "fixture": "Greuther Furth v Bielefeld",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3588055963994823,
+      "p_model": 0.358823546310005,
       "odds_available": 3.1,
       "devigged_market_p": 0.3012638182904177,
-      "edge_pct": 11.229734883839516,
-      "lam": 1.438459992384108,
-      "mu": 1.4900335991327123
+      "edge_pct": 11.235299356101546,
+      "lam": 1.4384846858885698,
+      "mu": 1.4899773115705799
     },
     {
       "kickoff": "2026-11-30",
@@ -790,12 +686,12 @@
       "fixture": "Catanzaro v Avellino",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4441184396092094,
+      "p_model": 0.44411626955269556,
       "odds_available": 2.5,
       "devigged_market_p": 0.3692394913410412,
-      "edge_pct": 11.02960990230235,
-      "lam": 1.631836127876539,
-      "mu": 1.297055460649778
+      "edge_pct": 11.029067388173885,
+      "lam": 1.6318044897036224,
+      "mu": 1.2970313686995072
     },
     {
       "kickoff": "2026-11-28",
@@ -803,12 +699,12 @@
       "fixture": "Albacete v Tenerife",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.63897004603597,
+      "p_model": 0.6389347061472221,
       "odds_available": 1.73,
       "devigged_market_p": 0.5459317585301837,
-      "edge_pct": 10.5418179642228,
-      "lam": 1.2524758855553202,
-      "mu": 0.8870500538330208
+      "edge_pct": 10.535704163469429,
+      "lam": 1.2525359848465205,
+      "mu": 0.8871211281782669
     },
     {
       "kickoff": "2026-11-28",
@@ -816,12 +712,12 @@
       "fixture": "AFC Wimbledon v Barnsley",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.470095050891417,
+      "p_model": 0.47008951269970434,
       "odds_available": 2.35,
       "devigged_market_p": 0.4005102040816326,
-      "edge_pct": 10.472336959482998,
-      "lam": 1.3108856767698465,
-      "mu": 1.486426068465984
+      "edge_pct": 10.471035484430512,
+      "lam": 1.3109677230177732,
+      "mu": 1.4863672373257548
     },
     {
       "kickoff": "2026-11-29",
@@ -829,12 +725,12 @@
       "fixture": "Dortmund v Leverkusen",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.40163940594173453,
+      "p_model": 0.40161538931761487,
       "odds_available": 2.75,
       "devigged_market_p": 0.3436754176610979,
-      "edge_pct": 10.45083663397699,
-      "lam": 1.8509281826724246,
-      "mu": 1.246880160927908
+      "edge_pct": 10.444232062344083,
+      "lam": 1.8509358030966476,
+      "mu": 1.2469834075143147
     },
     {
       "kickoff": "2026-11-29",
@@ -842,25 +738,12 @@
       "fixture": "Sociedad v Sevilla",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.6081970997968066,
+      "p_model": 0.6081697644355047,
       "odds_available": 1.8,
       "devigged_market_p": 0.5263157894736842,
-      "edge_pct": 9.475477963425183,
-      "lam": 1.8583843730220693,
-      "mu": 1.2852037440644468
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "T1",
-      "fixture": "Alanyaspor v Konyaspor",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.41232491953141687,
-      "odds_available": 2.65,
-      "devigged_market_p": 0.3476909845072204,
-      "edge_pct": 9.266103675825477,
-      "lam": 1.3031883334913918,
-      "mu": 1.0796520304589066
+      "edge_pct": 9.470557598390862,
+      "lam": 1.8582967234276875,
+      "mu": 1.2851631174106886
     },
     {
       "kickoff": "2026-11-28",
@@ -868,25 +751,12 @@
       "fixture": "Rangers v Falkirk",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.1676738692157051,
+      "p_model": 0.16768401279741885,
       "odds_available": 6.5,
       "devigged_market_p": 0.1352114472494298,
-      "edge_pct": 8.988014990208315,
-      "lam": 2.4732232743533538,
-      "mu": 1.0355507356236446
-    },
-    {
-      "kickoff": "2026-11-28",
-      "league": "SC0",
-      "fixture": "Motherwell v Hibernian",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5179883300398701,
-      "odds_available": 2.1,
-      "devigged_market_p": 0.4516971279373368,
-      "edge_pct": 8.777549308372734,
-      "lam": 1.398114214734721,
-      "mu": 1.2036444895160725
+      "edge_pct": 8.99460831832224,
+      "lam": 2.473107728356628,
+      "mu": 1.0355940482209807
     },
     {
       "kickoff": "2026-11-29",
@@ -894,12 +764,25 @@
       "fixture": "Zwolle v AZ Alkmaar",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.19776780563834895,
+      "p_model": 0.19780689080760203,
       "odds_available": 5.5,
       "devigged_market_p": 0.16746185084986015,
-      "edge_pct": 8.772293101091932,
-      "lam": 1.0960391674177108,
-      "mu": 1.9932553901581276
+      "edge_pct": 8.793789944181118,
+      "lam": 1.0961387555336772,
+      "mu": 1.9931210324779831
+    },
+    {
+      "kickoff": "2026-11-28",
+      "league": "SC0",
+      "fixture": "Motherwell v Hibernian",
+      "market": "over_under",
+      "selection": "UNDER",
+      "p_model": 0.5179759049006109,
+      "odds_available": 2.1,
+      "devigged_market_p": 0.4516971279373368,
+      "edge_pct": 8.774940029128286,
+      "lam": 1.3981427204721946,
+      "mu": 1.2036654980300818
     },
     {
       "kickoff": "2026-11-28",
@@ -907,25 +790,12 @@
       "fixture": "Peterboro v Cambridge",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4829757245124084,
+      "p_model": 0.4829520793509017,
       "odds_available": 2.25,
       "devigged_market_p": 0.41787356195315345,
-      "edge_pct": 8.669538015291888,
-      "lam": 1.6899501018523526,
-      "mu": 1.200698839590783
-    },
-    {
-      "kickoff": "2026-11-29",
-      "league": "I2",
-      "fixture": "Sudtirol v Mantova",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.39498671430739857,
-      "odds_available": 2.75,
-      "devigged_market_p": 0.3313805207898332,
-      "edge_pct": 8.621346434534605,
-      "lam": 1.3694317150478998,
-      "mu": 1.2134981805937313
+      "edge_pct": 8.664217853952882,
+      "lam": 1.6898765790699262,
+      "mu": 1.2007279938447117
     },
     {
       "kickoff": "2026-11-29",
@@ -933,12 +803,25 @@
       "fixture": "Brighton v Newcastle",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2068904293487888,
+      "p_model": 0.20691118518535878,
       "odds_available": 5.25,
       "devigged_market_p": 0.17588094654386177,
-      "edge_pct": 8.617475408114107,
-      "lam": 1.9967924273908513,
-      "mu": 1.1429257971130746
+      "edge_pct": 8.628372222313363,
+      "lam": 1.9966707141047595,
+      "mu": 1.1429444411569383
+    },
+    {
+      "kickoff": "2026-11-29",
+      "league": "I2",
+      "fixture": "Sudtirol v Mantova",
+      "market": "1x2",
+      "selection": "H",
+      "p_model": 0.39499937444913413,
+      "odds_available": 2.75,
+      "devigged_market_p": 0.3313805207898332,
+      "edge_pct": 8.624827973511895,
+      "lam": 1.3694593892475295,
+      "mu": 1.2134756578839887
     },
     {
       "kickoff": "2026-11-28",
@@ -946,12 +829,12 @@
       "fixture": "Westerlo v RAAL La Louviere",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.6387829338750346,
+      "p_model": 0.6387579299704875,
       "odds_available": 1.7,
       "devigged_market_p": 0.5526315789473685,
-      "edge_pct": 8.593098758755868,
-      "lam": 2.0249378722381706,
-      "mu": 1.2661785544950122
+      "edge_pct": 8.588848094982882,
+      "lam": 2.0248181158465344,
+      "mu": 1.2661742365173594
     },
     {
       "kickoff": "2026-11-28",
@@ -959,12 +842,12 @@
       "fixture": "Stuttgart v Ein Frankfurt",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.5927536778926096,
+      "p_model": 0.592726014849631,
       "odds_available": 1.83,
       "devigged_market_p": 0.5287159206609092,
-      "edge_pct": 8.473923054347555,
-      "lam": 2.499598104870392,
-      "mu": 1.4975029768497161
+      "edge_pct": 8.468860717482496,
+      "lam": 2.4994278119880025,
+      "mu": 1.497477785010642
     },
     {
       "kickoff": "2026-11-28",
@@ -972,12 +855,12 @@
       "fixture": "Wigan v Plymouth",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.4121513614584985,
+      "p_model": 0.41213246945492826,
       "odds_available": 2.63,
       "devigged_market_p": 0.3556416926781313,
-      "edge_pct": 8.395808063585108,
-      "lam": 1.246979204894814,
-      "mu": 1.4484556029705768
+      "edge_pct": 8.390839466646138,
+      "lam": 1.2470175482653507,
+      "mu": 1.4484113706956496
     },
     {
       "kickoff": "2026-11-28",
@@ -985,12 +868,12 @@
       "fixture": "Stockport v Leyton Orient",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4330336630573379,
+      "p_model": 0.4330472853075418,
       "odds_available": 2.5,
       "devigged_market_p": 0.375,
-      "edge_pct": 8.258415764334481,
-      "lam": 1.9530275199211373,
-      "mu": 1.0033643962709817
+      "edge_pct": 8.261821326885443,
+      "lam": 1.9529208839911532,
+      "mu": 1.0034110891558947
     },
     {
       "kickoff": "2026-11-28",
@@ -998,12 +881,12 @@
       "fixture": "Osnabruck v Hannover",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.37309351114532424,
+      "p_model": 0.37311776665652463,
       "odds_available": 2.9,
       "devigged_market_p": 0.3167919383218998,
-      "edge_pct": 8.197118232144017,
-      "lam": 1.3739446448442958,
-      "mu": 1.3351415330679421
+      "edge_pct": 8.204152330392134,
+      "lam": 1.3740038720016328,
+      "mu": 1.3351030469790806
     },
     {
       "kickoff": "2026-11-28",
@@ -1011,12 +894,12 @@
       "fixture": "Bromley v Burton",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5397573218387061,
+      "p_model": 0.5397233988687713,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 7.951464367741212,
-      "lam": 1.13844270807888,
-      "mu": 1.3773942422058278
+      "edge_pct": 7.94467977375426,
+      "lam": 1.1386299697136684,
+      "mu": 1.3773396523478307
     },
     {
       "kickoff": "2026-11-29",
@@ -1024,12 +907,12 @@
       "fixture": "Lyon v Monaco",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4675737604833939,
+      "p_model": 0.46757012991653946,
       "odds_available": 2.3,
       "devigged_market_p": 0.4128084686814846,
-      "edge_pct": 7.541964911180576,
-      "lam": 1.6121112791509178,
-      "mu": 1.1846439467702796
+      "edge_pct": 7.541129880804065,
+      "lam": 1.6121127283915389,
+      "mu": 1.1846620926580471
     },
     {
       "kickoff": "2026-11-29",
@@ -1037,12 +920,12 @@
       "fixture": "Nijmegen v Twente",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.37329814434738273,
+      "p_model": 0.373297099665413,
       "odds_available": 2.88,
       "devigged_market_p": 0.32710280373831774,
-      "edge_pct": 7.509865572046226,
-      "lam": 1.3275835692123876,
-      "mu": 1.9042674590883766
+      "edge_pct": 7.509564703638949,
+      "lam": 1.3276611137544767,
+      "mu": 1.904194977570465
     },
     {
       "kickoff": "2026-11-29",
@@ -1050,12 +933,12 @@
       "fixture": "Fulham v Bournemouth",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5372732323969919,
+      "p_model": 0.5372521600381794,
       "odds_available": 2.0,
       "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 7.454646479398375,
-      "lam": 1.2077001866511814,
-      "mu": 1.3178614610140897
+      "edge_pct": 7.450432007635888,
+      "lam": 1.2077921349303857,
+      "mu": 1.3178520915706078
     },
     {
       "kickoff": "2026-11-30",
@@ -1063,12 +946,12 @@
       "fixture": "Besiktas v Galatasaray",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.372753841389133,
+      "p_model": 0.37274615622667984,
       "odds_available": 2.87,
       "devigged_market_p": 0.3159700835185536,
-      "edge_pct": 6.980352478681162,
-      "lam": 1.5607132501331606,
-      "mu": 1.5396639054231298
+      "edge_pct": 6.978146837057109,
+      "lam": 1.5607758198525332,
+      "mu": 1.5396804935233979
     },
     {
       "kickoff": "2026-11-29",
@@ -1076,12 +959,12 @@
       "fixture": "Sassuolo v Napoli",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4492498121865163,
+      "p_model": 0.4492597245513317,
       "odds_available": 2.38,
       "devigged_market_p": 0.39746835443037976,
-      "edge_pct": 6.921455300390877,
-      "lam": 0.9931509588100258,
-      "mu": 1.8926849630304112
+      "edge_pct": 6.923814443216925,
+      "lam": 0.9932346241680712,
+      "mu": 1.8925586375271586
     },
     {
       "kickoff": "2026-11-29",
@@ -1089,12 +972,12 @@
       "fixture": "Arezzo v Pisa",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.5478963087262342,
+      "p_model": 0.5478742795068823,
       "odds_available": 1.95,
       "devigged_market_p": 0.48684210526315796,
-      "edge_pct": 6.839780201615664,
-      "lam": 1.0254801296325629,
-      "mu": 1.8480962001317627
+      "edge_pct": 6.8354845038420375,
+      "lam": 1.0257032617560655,
+      "mu": 1.8477786160828955
     },
     {
       "kickoff": "2026-11-28",
@@ -1102,12 +985,12 @@
       "fixture": "Dresden v St Pauli",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3956560022728888,
+      "p_model": 0.3956752655668438,
       "odds_available": 2.7,
       "devigged_market_p": 0.3431076100124963,
-      "edge_pct": 6.827120613679982,
-      "lam": 1.513065029083412,
-      "mu": 1.3978864255775414
+      "edge_pct": 6.832321703047839,
+      "lam": 1.5131133865278419,
+      "mu": 1.3978559028727862
     },
     {
       "kickoff": "2026-11-28",
@@ -1115,12 +998,12 @@
       "fixture": "Derby v Watford",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4746356144543233,
+      "p_model": 0.474629287901015,
       "odds_available": 2.25,
       "devigged_market_p": 0.42148461382777286,
-      "edge_pct": 6.793013252222746,
-      "lam": 1.5132072910672227,
-      "mu": 1.0593816119612065
+      "edge_pct": 6.79158977772838,
+      "lam": 1.513230416350733,
+      "mu": 1.0594349990797423
     },
     {
       "kickoff": "2026-11-29",
@@ -1128,12 +1011,12 @@
       "fixture": "Gil Vicente v Estoril",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2465015285072248,
+      "p_model": 0.24652051688848972,
       "odds_available": 4.33,
       "devigged_market_p": 0.2077328456276942,
-      "edge_pct": 6.735161843628346,
-      "lam": 1.6395076258945553,
-      "mu": 1.0134550846868655
+      "edge_pct": 6.743383812716042,
+      "lam": 1.6394098088143125,
+      "mu": 1.013466216110402
     },
     {
       "kickoff": "2026-11-29",
@@ -1141,12 +1024,12 @@
       "fixture": "Roma v Monza",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.1522321546033161,
+      "p_model": 0.1522595847197932,
       "odds_available": 7.0,
       "devigged_market_p": 0.12634588683915146,
-      "edge_pct": 6.562508222321273,
-      "lam": 2.6714527617664574,
-      "mu": 1.0252187102578638
+      "edge_pct": 6.581709303855243,
+      "lam": 2.6711010457512034,
+      "mu": 1.0252515006162108
     },
     {
       "kickoff": "2026-11-29",
@@ -1154,12 +1037,12 @@
       "fixture": "AEK v PAOK",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.28023514999050264,
+      "p_model": 0.2802342366471418,
       "odds_available": 3.8,
       "devigged_market_p": 0.23649142882359359,
-      "edge_pct": 6.489356996390994,
-      "lam": 1.7406525929150911,
-      "mu": 0.9123559532744134
+      "edge_pct": 6.48900992591388,
+      "lam": 1.7406440202937987,
+      "mu": 0.9125372904507297
     },
     {
       "kickoff": "2026-11-29",
@@ -1167,12 +1050,12 @@
       "fixture": "St Truiden v Genk",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4429554838054729,
+      "p_model": 0.44295318398990635,
       "odds_available": 2.4,
       "devigged_market_p": 0.3893129770992367,
-      "edge_pct": 6.30931611331349,
-      "lam": 1.5305588626989037,
-      "mu": 1.3824687261771522
+      "edge_pct": 6.308764157577529,
+      "lam": 1.5305906247062235,
+      "mu": 1.3824469447057715
     },
     {
       "kickoff": "2026-11-28",
@@ -1180,12 +1063,12 @@
       "fixture": "Hertha v Karlsruhe",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.34236671185344136,
+      "p_model": 0.3423951725838298,
       "odds_available": 3.1,
       "devigged_market_p": 0.30493273542600896,
-      "edge_pct": 6.133680674566833,
-      "lam": 2.3004473068841342,
-      "mu": 1.0860251170894941
+      "edge_pct": 6.14250350098724,
+      "lam": 2.3002556998968093,
+      "mu": 1.0860699680294255
     },
     {
       "kickoff": "2026-11-29",
@@ -1193,12 +1076,12 @@
       "fixture": "Everton v Liverpool",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.48198452524944657,
+      "p_model": 0.4819764504813484,
       "odds_available": 2.2,
       "devigged_market_p": 0.43152454780361754,
-      "edge_pct": 6.036595554878255,
-      "lam": 1.1855365241281046,
-      "mu": 1.562282323087181
+      "edge_pct": 6.034819105896649,
+      "lam": 1.18563508417007,
+      "mu": 1.5622171472274524
     },
     {
       "kickoff": "2026-11-29",
@@ -1206,12 +1089,12 @@
       "fixture": "Sampdoria v Cremonese",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.621142567837639,
+      "p_model": 0.6211193399676602,
       "odds_available": 1.7,
       "devigged_market_p": 0.5526315789473685,
-      "edge_pct": 5.594236532398633,
-      "lam": 1.1166249716828833,
-      "mu": 1.08923620820414
+      "edge_pct": 5.590287794502236,
+      "lam": 1.1166959467378574,
+      "mu": 1.0892519050580651
     },
     {
       "kickoff": "2026-11-28",
@@ -1219,12 +1102,12 @@
       "fixture": "Preston v Norwich",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.4581606303429271,
+      "p_model": 0.4581642976918391,
       "odds_available": 2.3,
       "devigged_market_p": 0.413265306122449,
-      "edge_pct": 5.3769449788732215,
-      "lam": 1.2715680612713751,
-      "mu": 1.5761370954921172
+      "edge_pct": 5.377788469122979,
+      "lam": 1.2715942007335266,
+      "mu": 1.5760953553196317
     },
     {
       "kickoff": "2026-11-29",
@@ -1232,12 +1115,12 @@
       "fixture": "Feyenoord v Ajax",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.3658125609308671,
+      "p_model": 0.36580950793374556,
       "odds_available": 2.88,
       "devigged_market_p": 0.32710280373831774,
-      "edge_pct": 5.354017548089729,
-      "lam": 1.799801206721185,
-      "mu": 1.4686030771764829
+      "edge_pct": 5.353138284918724,
+      "lam": 1.7998023868900006,
+      "mu": 1.4686169124329793
     },
     {
       "kickoff": "2026-11-29",
@@ -1245,12 +1128,12 @@
       "fixture": "Den Haag v Utrecht",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.43885982303904086,
+      "p_model": 0.43882519387621854,
       "odds_available": 2.4,
       "devigged_market_p": 0.3940769994156015,
-      "edge_pct": 5.326357529369807,
-      "lam": 1.3328480642390506,
-      "mu": 1.634872440630698
+      "edge_pct": 5.318046530292442,
+      "lam": 1.3329902584297846,
+      "mu": 1.6348513333820758
     },
     {
       "kickoff": "2026-11-28",
@@ -1258,12 +1141,12 @@
       "fixture": "West Ham v Stoke",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.6084992830685397,
+      "p_model": 0.6084615842057411,
       "odds_available": 1.73,
       "devigged_market_p": 0.5483028720626633,
-      "edge_pct": 5.270375970857377,
-      "lam": 2.1116520025899335,
-      "mu": 1.0333716854099204
+      "edge_pct": 5.263854067593221,
+      "lam": 2.1114529439729544,
+      "mu": 1.0333937291911282
     },
     {
       "kickoff": "2026-11-29",
@@ -1271,12 +1154,12 @@
       "fixture": "Hoffenheim v Augsburg",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2631467410319062,
+      "p_model": 0.26315270498851434,
       "odds_available": 4.0,
       "devigged_market_p": 0.2318062702449496,
-      "edge_pct": 5.258696412762487,
-      "lam": 2.2305753460779667,
-      "mu": 1.545387961998357
+      "edge_pct": 5.261081995405736,
+      "lam": 2.230474944907548,
+      "mu": 1.545353008733412
     },
     {
       "kickoff": "2026-11-28",
@@ -1284,12 +1167,12 @@
       "fixture": "Cambuur v Sparta Rotterdam",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4894328984225311,
+      "p_model": 0.48940990573993026,
       "odds_available": 2.15,
       "devigged_market_p": 0.44548035083762116,
-      "edge_pct": 5.228073160844193,
-      "lam": 2.067049588608905,
-      "mu": 1.563523389948647
+      "edge_pct": 5.223129734085008,
+      "lam": 2.0668779793100476,
+      "mu": 1.563459159833798
     },
     {
       "kickoff": "2026-11-28",
@@ -1297,25 +1180,12 @@
       "fixture": "Eldense v Girona",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3387313512696709,
+      "p_model": 0.33877246867245164,
       "odds_available": 3.1,
       "devigged_market_p": 0.29831952693297653,
-      "edge_pct": 5.006718893597983,
-      "lam": 1.1724149273929434,
-      "mu": 1.2756565441420278
-    },
-    {
-      "kickoff": "2026-11-27",
-      "league": "T1",
-      "fixture": "Rizespor v Kasimpasa",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.4883649717579871,
-      "odds_available": 2.15,
-      "devigged_market_p": 0.43717277486910994,
-      "edge_pct": 4.998468927967226,
-      "lam": 1.5521311678320713,
-      "mu": 1.1694014728623756
+      "edge_pct": 5.019465288460023,
+      "lam": 1.172522147809681,
+      "mu": 1.275596326636569
     },
     {
       "kickoff": "2026-11-28",
@@ -1323,12 +1193,12 @@
       "fixture": "Vicenza v Cesena",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.5366210442317226,
+      "p_model": 0.5366026412353078,
       "odds_available": 1.95,
       "devigged_market_p": 0.48684210526315796,
-      "edge_pct": 4.641103625185905,
-      "lam": 1.36030853333078,
-      "mu": 1.4652705497329708
+      "edge_pct": 4.63751504088501,
+      "lam": 1.3603680460437833,
+      "mu": 1.4651332628922242
     },
     {
       "kickoff": "2026-11-28",
@@ -1336,16 +1206,16 @@
       "fixture": "Torino v Lazio",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5450778676272493,
+      "p_model": 0.5450732232894977,
       "odds_available": 1.91,
       "devigged_market_p": 0.5,
-      "edge_pct": 4.109872716804608,
-      "lam": 1.023621616981827,
-      "mu": 1.471451300252573
+      "edge_pct": 4.10898564829405,
+      "lam": 1.0236846976400644,
+      "mu": 1.4714063070625232
     }
   ],
   "running": {
-    "picks_total": 1273,
+    "picks_total": 1362,
     "picks_with_clv": 1165,
     "mean_clv_fair_pct": -6.951,
     "clv_ci95": [
