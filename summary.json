@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28T14:05:47+00:00",
- "today": "2026-11-28",
- "fixtures": 120,
- "divisions": 16,
- "market_lines": 9840,
- "history_matches": 41979,
+ "generated": "2026-11-29T14:07:17+00:00",
+ "today": "2026-11-29",
+ "fixtures": 55,
+ "divisions": 15,
+ "market_lines": 4510,
+ "history_matches": 38088,
  "validation": {
   "goals": "no better than league average",
   "corners": "no better than league average",
@@ -19,10 +19,7 @@
   {
    "div": "B1",
    "train": 2193,
-   "skipped": [
-    "Charleroi v Beveren (9 eff. matches)",
-    "Lommel SK v Waregem (9 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -32,15 +29,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 328
   },
   {
    "div": "D1",
    "train": 2232,
-   "skipped": [
-    "FC Koln v Elversberg (8 eff. matches)",
-    "Paderborn v Schalke 04 (8 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -50,7 +44,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 246
   },
   {
    "div": "D2",
@@ -68,13 +62,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 410
+   "rows": 82
   },
   {
    "div": "E0",
    "train": 2770,
    "skipped": [
-    "Leeds v Coventry (9 eff. matches)",
     "Crystal Palace v Hull (9 eff. matches)"
    ],
    "models": [
@@ -86,7 +79,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 410
   },
   {
    "div": "E1",
@@ -101,44 +94,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 902
-  },
-  {
-   "div": "E2",
-   "train": 3891,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 902
-  },
-  {
-   "div": "E3",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "EC",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
+   "rows": 82
   },
   {
    "div": "F1",
    "train": 2436,
-   "skipped": [
-    "Nice v Troyes (9 eff. matches)",
-    "Le Mans v Lille (9 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -148,15 +109,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 246
   },
   {
    "div": "G1",
    "train": 1745,
-   "skipped": [
-    "Kifisia v Kalamata (9 eff. matches)",
-    "Iraklis v Panetolikos (9 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -166,7 +124,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 410
+   "rows": 328
   },
   {
    "div": "I1",
@@ -181,7 +139,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 492
   },
   {
    "div": "I2",
@@ -196,7 +154,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 410
   },
   {
    "div": "N1",
@@ -211,14 +169,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 656
+   "rows": 410
   },
   {
    "div": "P1",
    "train": 2240,
-   "skipped": [
-    "Academico Viseu v Alverca (8 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -228,7 +184,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 328
   },
   {
    "div": "SC0",
@@ -243,7 +199,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 82
   },
   {
    "div": "SP1",
@@ -258,7 +214,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 410
   },
   {
    "div": "SP2",
@@ -273,13 +229,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 410
   },
   {
    "div": "T1",
    "train": 2584,
    "skipped": [
-    "Gaziantep v Amedspor (10 eff. matches)",
     "Corum v Kocaelispor (10 eff. matches)",
     "Fenerbahce v Erzurumspor (10 eff. matches)"
    ],
@@ -292,7 +247,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 328
+   "rows": 246
   }
  ]
 }
