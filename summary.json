@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-01T23:43:00+00:00",
- "today": "2026-12-01",
- "fixtures": 28,
- "divisions": 4,
- "market_lines": 2296,
- "history_matches": 11118,
+ "generated": "2026-12-03T04:50:32+00:00",
+ "today": "2026-12-03",
+ "fixtures": 1,
+ "divisions": 1,
+ "market_lines": 82,
+ "history_matches": 2780,
  "validation": {
   "goals": "no better than league average",
   "corners": "no better than league average",
@@ -19,24 +19,6 @@
   {
    "div": "E0",
    "train": 2780,
-   "skipped": [
-    "Coventry v Ipswich (10 eff. matches)",
-    "Hull v Nott'm Forest (10 eff. matches)"
-   ],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 656
-  },
-  {
-   "div": "E2",
-   "train": 3903,
    "skipped": [],
    "models": [
     "goals",
@@ -47,51 +29,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 984
-  },
-  {
-   "div": "E3",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "SC0",
-   "train": 1636,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 492
-  },
-  {
-   "div": "SC1",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "SP1",
-   "train": 2799,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 164
+   "rows": 82
   }
  ]
 }
