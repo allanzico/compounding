@@ -1,50 +1,32 @@
 {
-  "run_at": "2026-12-03T04:50:31+00:00",
-  "today": "2026-12-03",
+  "run_at": "2026-12-04T05:52:11+00:00",
+  "today": "2026-12-04",
   "notify": false,
   "errors": [],
-  "history_matches": 11118,
-  "history_with_closing": 11118,
-  "picks_settled_today": 0,
-  "fixtures_scanned": 1,
-  "divisions_priced": [
-    "E0"
-  ],
+  "history_matches": 11147,
+  "history_with_closing": 11147,
+  "picks_settled_today": 21,
+  "fixtures_scanned": 0,
+  "divisions_priced": [],
   "divisions_skipped": {},
   "fixtures_skipped_thin_ratings": 0,
   "thin_teams": [],
-  "implausible_edges_rejected": 1,
-  "implausible_examples": [
-    "Tottenham v Fulham (E0) A edge +47%"
-  ],
-  "qualifying_picks": [
-    {
-      "kickoff": "2026-12-03",
-      "league": "E0",
-      "fixture": "Tottenham v Fulham",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5795417243971012,
-      "odds_available": 2.1,
-      "devigged_market_p": 0.4516971279373368,
-      "edge_pct": 21.703762123391247,
-      "lam": 1.3044219933730006,
-      "mu": 1.0580571860324668
-    }
-  ],
+  "implausible_edges_rejected": 0,
+  "implausible_examples": [],
+  "qualifying_picks": [],
   "running": {
     "picks_total": 1436,
-    "picks_with_clv": 1383,
-    "mean_clv_fair_pct": -7.041,
+    "picks_with_clv": 1404,
+    "mean_clv_fair_pct": -6.991,
     "clv_ci95": [
-      -7.561,
-      -6.521
+      -7.507,
+      -6.476
     ],
     "clv_verdict": "negative and significant",
-    "kill_criterion": "MET \u2014 1383 picks with mean fair CLV -7.04%. Method v2 section 8 says stop.",
-    "picks_settled": 1383,
-    "paper_roi_pct": -3.825,
-    "hit_rate": 0.3529
+    "kill_criterion": "MET \u2014 1404 picks with mean fair CLV -6.99%. Method v2 section 8 says stop.",
+    "picks_settled": 1404,
+    "paper_roi_pct": -4.216,
+    "hit_rate": 0.3526
   },
   "gate_passed": false,
   "notify_reasons": []
