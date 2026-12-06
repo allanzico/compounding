@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05T14:13:21+00:00",
- "today": "2026-12-05",
- "fixtures": 115,
- "divisions": 16,
- "market_lines": 9430,
- "history_matches": 42485,
+ "generated": "2026-12-06T14:19:33+00:00",
+ "today": "2026-12-06",
+ "fixtures": 50,
+ "divisions": 14,
+ "market_lines": 4100,
+ "history_matches": 38570,
  "validation": {
   "goals": "no better than league average",
   "corners": "no better than league average",
@@ -32,7 +32,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 0
   },
   {
    "div": "D2",
@@ -47,7 +47,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 246
   },
   {
    "div": "E0",
@@ -62,7 +62,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 246
   },
   {
    "div": "E1",
@@ -77,42 +77,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 902
-  },
-  {
-   "div": "E2",
-   "train": 3915,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
    "rows": 82
-  },
-  {
-   "div": "E3",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "EC",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
   },
   {
    "div": "F1",
    "train": 2445,
    "skipped": [
-    "Paris FC v Le Mans (10 eff. matches)",
     "Troyes v Lyon (10 eff. matches)"
    ],
    "models": [
@@ -124,7 +94,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 164
   },
   {
    "div": "F2",
@@ -139,7 +109,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 246
+   "rows": 82
   },
   {
    "div": "G1",
@@ -172,7 +142,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 492
   },
   {
    "div": "I2",
@@ -187,7 +157,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 328
   },
   {
    "div": "N1",
@@ -202,7 +172,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 656
+   "rows": 328
   },
   {
    "div": "P1",
@@ -219,7 +189,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 328
   },
   {
    "div": "SC0",
@@ -234,28 +204,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
-  },
-  {
-   "div": "SC1",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "SC2",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "SC3",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
+   "rows": 82
   },
   {
    "div": "SP1",
@@ -270,7 +219,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 410
   },
   {
    "div": "SP2",
@@ -285,7 +234,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 902
+   "rows": 574
   },
   {
    "div": "T1",
@@ -300,7 +249,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 656
+   "rows": 410
   }
  ]
 }
