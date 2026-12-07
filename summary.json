@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06T14:19:33+00:00",
- "today": "2026-12-06",
- "fixtures": 50,
- "divisions": 14,
- "market_lines": 4100,
- "history_matches": 38570,
+ "generated": "2026-12-07T16:52:43+00:00",
+ "today": "2026-12-07",
+ "fixtures": 10,
+ "divisions": 8,
+ "market_lines": 820,
+ "history_matches": 19761,
  "validation": {
   "goals": "no better than league average",
   "corners": "no better than league average",
@@ -16,86 +16,6 @@
   "sot": "beats league average"
  },
  "diagnostics": [
-  {
-   "div": "D1",
-   "train": 2241,
-   "skipped": [
-    "Elversberg v Stuttgart (9 eff. matches)",
-    "Schalke 04 v Dortmund (9 eff. matches)"
-   ],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 0
-  },
-  {
-   "div": "D2",
-   "train": 2259,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 246
-  },
-  {
-   "div": "E0",
-   "train": 2790,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 246
-  },
-  {
-   "div": "E1",
-   "train": 4080,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "F1",
-   "train": 2445,
-   "skipped": [
-    "Troyes v Lyon (10 eff. matches)"
-   ],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 164
-  },
   {
    "div": "F2",
    "train": 2527,
@@ -114,10 +34,7 @@
   {
    "div": "G1",
    "train": 1752,
-   "skipped": [
-    "OFI Crete v Iraklis (10 eff. matches)",
-    "Kalamata v Levadeiakos (10 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -127,7 +44,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 328
+   "rows": 82
   },
   {
    "div": "I1",
@@ -142,44 +59,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
-  },
-  {
-   "div": "I2",
-   "train": 2800,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
-  },
-  {
-   "div": "N1",
-   "train": 2194,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
+   "rows": 164
   },
   {
    "div": "P1",
    "train": 2249,
-   "skipped": [
-    "Famalicao v Academico Viseu (9 eff. matches)"
-   ],
+   "skipped": [],
    "models": [
     "goals",
     "ht_goals",
@@ -189,7 +74,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 328
+   "rows": 82
   },
   {
    "div": "SC0",
@@ -219,7 +104,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 410
+   "rows": 82
   },
   {
    "div": "SP2",
@@ -234,7 +119,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 164
   },
   {
    "div": "T1",
@@ -249,7 +134,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 410
+   "rows": 82
   }
  ]
 }
