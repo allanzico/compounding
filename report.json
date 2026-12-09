@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-08T16:34:15+00:00",
-  "today": "2026-12-08",
+  "run_at": "2026-12-09T18:50:45+00:00",
+  "today": "2026-12-09",
   "notify": false,
   "errors": [],
   "history_matches": 14236,
   "history_with_closing": 14228,
-  "picks_settled_today": 31,
-  "fixtures_scanned": 26,
+  "picks_settled_today": 0,
+  "fixtures_scanned": 13,
   "divisions_priced": [
     "E1",
     "E2",
@@ -18,10 +18,8 @@
   },
   "fixtures_skipped_thin_ratings": 0,
   "thin_teams": [],
-  "implausible_edges_rejected": 1,
-  "implausible_examples": [
-    "Swansea v Bolton (E1) A edge +28%"
-  ],
+  "implausible_edges_rejected": 0,
+  "implausible_examples": [],
   "qualifying_picks": [
     {
       "kickoff": "2026-12-09",
@@ -29,12 +27,12 @@
       "fixture": "Castellon v Eibar",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5659688737888573,
+      "p_model": 0.5659551429209209,
       "odds_available": 2.15,
       "devigged_market_p": 0.43717277486910994,
-      "edge_pct": 21.683307864604306,
-      "lam": 1.5043166394400012,
-      "mu": 0.9100162056232778
+      "edge_pct": 21.68035572799798,
+      "lam": 1.5043131488844048,
+      "mu": 0.910072378713865
     },
     {
       "kickoff": "2026-12-09",
@@ -42,38 +40,12 @@
       "fixture": "Preston v Portsmouth",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3901083775231625,
+      "p_model": 0.39010891988792235,
       "odds_available": 3.0,
       "devigged_market_p": 0.3132376089494119,
-      "edge_pct": 17.032513256948747,
-      "lam": 1.2741853844554367,
-      "mu": 1.143666370174898
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "Blackburn v Norwich",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5205725893280468,
-      "odds_available": 2.2,
-      "devigged_market_p": 0.43152454780361754,
-      "edge_pct": 14.525969652170323,
-      "lam": 1.2023567619834317,
-      "mu": 1.3891158963835233
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "Swansea v Bolton",
-      "market": "over_under",
-      "selection": "OVER",
-      "p_model": 0.6820776865389497,
-      "odds_available": 1.67,
-      "devigged_market_p": 0.5684754521963824,
-      "edge_pct": 13.906973652004595,
-      "lam": 2.0975250499980156,
-      "mu": 1.4183653720415412
+      "edge_pct": 17.032675966376697,
+      "lam": 1.2741922616306312,
+      "mu": 1.143673242005151
     },
     {
       "kickoff": "2026-12-09",
@@ -81,25 +53,12 @@
       "fixture": "Verona v Avellino",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.24090708127694208,
+      "p_model": 0.24091599658115767,
       "odds_available": 4.5,
       "devigged_market_p": 0.19906280789382988,
-      "edge_pct": 8.408186574623944,
-      "lam": 1.5957827730406422,
-      "mu": 1.0585739191412404
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "I2",
-      "fixture": "Benevento v Padova",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.17232332762985844,
-      "odds_available": 6.25,
-      "devigged_market_p": 0.1370529550688203,
-      "edge_pct": 7.702079768661529,
-      "lam": 1.7550563094694636,
-      "mu": 0.8651321825214345
+      "edge_pct": 8.412198461520948,
+      "lam": 1.5957376019355838,
+      "mu": 1.0585816882660029
     },
     {
       "kickoff": "2026-12-09",
@@ -107,38 +66,12 @@
       "fixture": "Southampton v Burnley",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.6521285011197656,
+      "p_model": 0.6520825290415198,
       "odds_available": 1.65,
       "devigged_market_p": 0.5844430488019409,
-      "edge_pct": 7.601202684761321,
-      "lam": 2.353012294149724,
-      "mu": 1.0896814052207704
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "Millwall v Sheffield United",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.4278757905763708,
-      "odds_available": 2.5,
-      "devigged_market_p": 0.3776710037287753,
-      "edge_pct": 6.9689476440927045,
-      "lam": 1.4681615464054993,
-      "mu": 1.2072042138238126
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "Wrexham v Charlton",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.22509341919771625,
-      "odds_available": 4.75,
-      "devigged_market_p": 0.19079825938015466,
-      "edge_pct": 6.919374118915211,
-      "lam": 1.4670195967855075,
-      "mu": 0.8917673114423394
+      "edge_pct": 7.593617291850752,
+      "lam": 2.352784198072054,
+      "mu": 1.089698133807269
     },
     {
       "kickoff": "2026-12-10",
@@ -146,38 +79,12 @@
       "fixture": "Leicester v Sheffield Weds",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2606554787666307,
+      "p_model": 0.2606608754861704,
       "odds_available": 4.1,
       "devigged_market_p": 0.2224046183036872,
-      "edge_pct": 6.868746294318573,
-      "lam": 1.857933165021263,
-      "mu": 1.298461001422861
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "I2",
-      "fixture": "Sampdoria v Modena",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.6394611014402292,
-      "odds_available": 1.67,
-      "devigged_market_p": 0.5628272251308901,
-      "edge_pct": 6.790003940518274,
-      "lam": 0.9336109924560791,
-      "mu": 1.204092310191981
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "I2",
-      "fixture": "Vicenza v Mantova",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.3049691518348265,
-      "odds_available": 3.5,
-      "devigged_market_p": 0.25779812802110147,
-      "edge_pct": 6.739203142189276,
-      "lam": 1.335836798756234,
-      "mu": 1.624382005908581
+      "edge_pct": 6.870958949329853,
+      "lam": 1.8577585550733733,
+      "mu": 1.2983663037187052
     },
     {
       "kickoff": "2026-12-09",
@@ -185,55 +92,16 @@
       "fixture": "Catanzaro v Virtus Entella",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.5075459665177096,
+      "p_model": 0.5075231186585442,
       "odds_available": 2.1,
       "devigged_market_p": 0.44797799527138293,
-      "edge_pct": 6.584652968719018,
-      "lam": 1.622373766132847,
-      "mu": 1.0024755097771902
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "QPR v Wolves",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5294809330360427,
-      "odds_available": 2.0,
-      "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 5.896186607208542,
-      "lam": 1.0857013169852332,
-      "mu": 1.4704961407865238
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "E1",
-      "fixture": "Birmingham v Watford",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.48041257397463943,
-      "odds_available": 2.2,
-      "devigged_market_p": 0.43152454780361754,
-      "edge_pct": 5.690766274420689,
-      "lam": 1.9044526183279804,
-      "mu": 0.8498799123666246
-    },
-    {
-      "kickoff": "2026-12-08",
-      "league": "I2",
-      "fixture": "Ascoli v Juve Stabia",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.24083063510521002,
-      "odds_available": 4.33,
-      "devigged_market_p": 0.2003359756808958,
-      "edge_pct": 4.279665000555943,
-      "lam": 1.5274616348962757,
-      "mu": 1.016543291126511
+      "edge_pct": 6.57985491829427,
+      "lam": 1.622329758635956,
+      "mu": 1.0025240501901975
     }
   ],
   "running": {
-    "picks_total": 1580,
+    "picks_total": 1586,
     "picks_with_clv": 1465,
     "mean_clv_fair_pct": -7.085,
     "clv_ci95": [
