@@ -1,36 +1,21 @@
 {
- "generated": "2026-12-09T18:50:48+00:00",
- "today": "2026-12-09",
- "fixtures": 13,
- "divisions": 4,
- "market_lines": 1066,
- "history_matches": 14236,
+ "generated": "2026-12-10T20:46:07+00:00",
+ "today": "2026-12-10",
+ "fixtures": 1,
+ "divisions": 1,
+ "market_lines": 82,
+ "history_matches": 3916,
  "validation": {
-  "sot": "beats league average",
   "shots": "marginal",
-  "yellows": "no better than league average",
-  "goals": "no better than league average",
-  "ht_goals": "no better than league average",
-  "fouls": "beats league average",
   "reds": "no better than league average",
-  "corners": "no better than league average"
+  "ht_goals": "no better than league average",
+  "sot": "beats league average",
+  "yellows": "no better than league average",
+  "fouls": "beats league average",
+  "corners": "no better than league average",
+  "goals": "no better than league average"
  },
  "diagnostics": [
-  {
-   "div": "E1",
-   "train": 4092,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
-  },
   {
    "div": "E2",
    "train": 3916,
@@ -45,43 +30,6 @@
     "yellows"
    ],
    "rows": 82
-  },
-  {
-   "div": "EC",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "I2",
-   "train": 2810,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 410
-  },
-  {
-   "div": "SP2",
-   "train": 3418,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 246
   }
  ]
 }

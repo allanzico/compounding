@@ -1,118 +1,48 @@
 {
-  "run_at": "2026-12-09T18:50:45+00:00",
-  "today": "2026-12-09",
+  "run_at": "2026-12-10T20:46:06+00:00",
+  "today": "2026-12-10",
   "notify": false,
   "errors": [],
-  "history_matches": 14236,
-  "history_with_closing": 14228,
-  "picks_settled_today": 0,
-  "fixtures_scanned": 13,
+  "history_matches": 14261,
+  "history_with_closing": 14253,
+  "picks_settled_today": 20,
+  "fixtures_scanned": 1,
   "divisions_priced": [
-    "E1",
-    "E2",
-    "I2",
-    "SP2"
+    "E2"
   ],
-  "divisions_skipped": {
-    "EC": "only 0 training matches"
-  },
+  "divisions_skipped": {},
   "fixtures_skipped_thin_ratings": 0,
   "thin_teams": [],
   "implausible_edges_rejected": 0,
   "implausible_examples": [],
   "qualifying_picks": [
     {
-      "kickoff": "2026-12-09",
-      "league": "SP2",
-      "fixture": "Castellon v Eibar",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5659551429209209,
-      "odds_available": 2.15,
-      "devigged_market_p": 0.43717277486910994,
-      "edge_pct": 21.68035572799798,
-      "lam": 1.5043131488844048,
-      "mu": 0.910072378713865
-    },
-    {
-      "kickoff": "2026-12-09",
-      "league": "E1",
-      "fixture": "Preston v Portsmouth",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.39010891988792235,
-      "odds_available": 3.0,
-      "devigged_market_p": 0.3132376089494119,
-      "edge_pct": 17.032675966376697,
-      "lam": 1.2741922616306312,
-      "mu": 1.143673242005151
-    },
-    {
-      "kickoff": "2026-12-09",
-      "league": "I2",
-      "fixture": "Verona v Avellino",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.24091599658115767,
-      "odds_available": 4.5,
-      "devigged_market_p": 0.19906280789382988,
-      "edge_pct": 8.412198461520948,
-      "lam": 1.5957376019355838,
-      "mu": 1.0585816882660029
-    },
-    {
-      "kickoff": "2026-12-09",
-      "league": "E1",
-      "fixture": "Southampton v Burnley",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.6520825290415198,
-      "odds_available": 1.65,
-      "devigged_market_p": 0.5844430488019409,
-      "edge_pct": 7.593617291850752,
-      "lam": 2.352784198072054,
-      "mu": 1.089698133807269
-    },
-    {
       "kickoff": "2026-12-10",
       "league": "E2",
       "fixture": "Leicester v Sheffield Weds",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2606608754861704,
+      "p_model": 0.26069904613509226,
       "odds_available": 4.1,
       "devigged_market_p": 0.2224046183036872,
-      "edge_pct": 6.870958949329853,
-      "lam": 1.8577585550733733,
-      "mu": 1.2983663037187052
-    },
-    {
-      "kickoff": "2026-12-09",
-      "league": "I2",
-      "fixture": "Catanzaro v Virtus Entella",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.5075231186585442,
-      "odds_available": 2.1,
-      "devigged_market_p": 0.44797799527138293,
-      "edge_pct": 6.57985491829427,
-      "lam": 1.622329758635956,
-      "mu": 1.0025240501901975
+      "edge_pct": 6.886608915387815,
+      "lam": 1.8575564638361717,
+      "mu": 1.2983963768894384
     }
   ],
   "running": {
-    "picks_total": 1586,
-    "picks_with_clv": 1465,
-    "mean_clv_fair_pct": -7.085,
+    "picks_total": 1587,
+    "picks_with_clv": 1485,
+    "mean_clv_fair_pct": -7.09,
     "clv_ci95": [
-      -7.588,
-      -6.582
+      -7.587,
+      -6.592
     ],
     "clv_verdict": "negative and significant",
-    "kill_criterion": "MET \u2014 1465 picks with mean fair CLV -7.08%. Method v2 section 8 says stop.",
-    "picks_settled": 1465,
-    "paper_roi_pct": -4.946,
-    "hit_rate": 0.3509
+    "kill_criterion": "MET \u2014 1485 picks with mean fair CLV -7.09%. Method v2 section 8 says stop.",
+    "picks_settled": 1485,
+    "paper_roi_pct": -5.294,
+    "hit_rate": 0.3508
   },
   "gate_passed": false,
   "notify_reasons": []
