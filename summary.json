@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-11T21:53:19+00:00",
- "today": "2026-12-11",
- "fixtures": 150,
+ "generated": "2026-12-12T20:38:56+00:00",
+ "today": "2026-12-12",
+ "fixtures": 136,
  "divisions": 17,
- "market_lines": 12300,
+ "market_lines": 11152,
  "history_matches": 44851,
  "validation": {
-  "goals": "no better than league average",
-  "corners": "no better than league average",
+  "sot": "beats league average",
   "shots": "marginal",
   "yellows": "no better than league average",
-  "fouls": "beats league average",
+  "goals": "no better than league average",
   "ht_goals": "no better than league average",
+  "fouls": "beats league average",
   "reds": "no better than league average",
-  "sot": "beats league average"
+  "corners": "no better than league average"
  },
  "diagnostics": [
   {
@@ -32,13 +32,12 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 492
   },
   {
    "div": "D1",
    "train": 2250,
    "skipped": [
-    "Hamburg v Schalke 04 (10 eff. matches)",
     "Paderborn v Elversberg (10 eff. matches)"
    ],
    "models": [
@@ -65,7 +64,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 574
   },
   {
    "div": "E0",
@@ -95,7 +94,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 984
+   "rows": 902
   },
   {
    "div": "E2",
@@ -132,7 +131,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 656
   },
   {
    "div": "F2",
@@ -147,7 +146,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 328
   },
   {
    "div": "G1",
@@ -177,7 +176,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 738
   },
   {
    "div": "I2",
@@ -213,7 +212,6 @@
    "div": "P1",
    "train": 2258,
    "skipped": [
-    "Academico Viseu v Arouca (10 eff. matches)",
     "Maritimo v Rio Ave (9 eff. matches)"
    ],
    "models": [
@@ -276,7 +274,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
+   "rows": 738
   },
   {
    "div": "SP2",
@@ -291,7 +289,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 902
+   "rows": 820
   },
   {
    "div": "T1",
@@ -306,7 +304,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 738
+   "rows": 656
   }
  ]
 }
