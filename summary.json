@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T22:20:43+00:00",
- "today": "2026-12-14",
- "fixtures": 9,
- "divisions": 8,
- "market_lines": 738,
- "history_matches": 20987,
+ "generated": "2026-12-16T01:02:38+00:00",
+ "today": "2026-12-16",
+ "fixtures": 1,
+ "divisions": 1,
+ "market_lines": 82,
+ "history_matches": 1765,
  "validation": {
   "goals": "no better than league average",
   "corners": "no better than league average",
@@ -17,113 +17,15 @@
  },
  "diagnostics": [
   {
-   "div": "E0",
-   "train": 2800,
+   "div": "E3",
+   "train": 0,
    "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "F2",
-   "train": 2536,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
+   "models": [],
+   "error": "only 0 training matches"
   },
   {
    "div": "G1",
-   "train": 1758,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "I1",
-   "train": 2800,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 164
-  },
-  {
-   "div": "P1",
-   "train": 2258,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "SP1",
-   "train": 2812,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "SP2",
-   "train": 3421,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
-  },
-  {
-   "div": "T1",
-   "train": 2602,
+   "train": 1765,
    "skipped": [],
    "models": [
     "goals",
