@@ -1,15 +1,13 @@
 {
-  "run_at": "2026-12-16T15:55:36+00:00",
-  "today": "2026-12-16",
+  "run_at": "2026-12-17T11:36:30+00:00",
+  "today": "2026-12-17",
   "notify": false,
   "errors": [],
-  "history_matches": 5693,
-  "history_with_closing": 5693,
-  "picks_settled_today": 0,
-  "fixtures_scanned": 1,
-  "divisions_priced": [
-    "G1"
-  ],
+  "history_matches": 5697,
+  "history_with_closing": 5697,
+  "picks_settled_today": 2,
+  "fixtures_scanned": 0,
+  "divisions_priced": [],
   "divisions_skipped": {
     "E3": "only 0 training matches"
   },
@@ -17,34 +15,20 @@
   "thin_teams": [],
   "implausible_edges_rejected": 0,
   "implausible_examples": [],
-  "qualifying_picks": [
-    {
-      "kickoff": "2026-12-16",
-      "league": "G1",
-      "fixture": "Atromitos v AEK",
-      "market": "1x2",
-      "selection": "D",
-      "p_model": 0.27617880354985186,
-      "odds_available": 4.33,
-      "devigged_market_p": 0.20642730986013225,
-      "edge_pct": 19.585421937085854,
-      "lam": 0.7967329897112573,
-      "mu": 1.7565942090130047
-    }
-  ],
+  "qualifying_picks": [],
   "running": {
     "picks_total": 1830,
-    "picks_with_clv": 1616,
-    "mean_clv_fair_pct": -6.929,
+    "picks_with_clv": 1618,
+    "mean_clv_fair_pct": -6.978,
     "clv_ci95": [
-      -7.404,
-      -6.453
+      -7.459,
+      -6.498
     ],
     "clv_verdict": "negative and significant",
-    "kill_criterion": "MET \u2014 1616 picks with mean fair CLV -6.93%. Method v2 section 8 says stop.",
-    "picks_settled": 1616,
-    "paper_roi_pct": -8.442,
-    "hit_rate": 0.3422
+    "kill_criterion": "MET \u2014 1618 picks with mean fair CLV -6.98%. Method v2 section 8 says stop.",
+    "picks_settled": 1618,
+    "paper_roi_pct": -8.556,
+    "hit_rate": 0.3418
   },
   "gate_passed": false,
   "notify_reasons": []
