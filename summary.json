@@ -1,66 +1,21 @@
 {
- "generated": "2026-12-20T10:44:42+00:00",
- "today": "2026-12-20",
- "fixtures": 53,
- "divisions": 13,
- "market_lines": 4346,
- "history_matches": 31957,
+ "generated": "2026-12-21T12:53:06+00:00",
+ "today": "2026-12-21",
+ "fixtures": 6,
+ "divisions": 5,
+ "market_lines": 492,
+ "history_matches": 13942,
  "validation": {
-  "ht_goals": "no better than league average",
   "corners": "no better than league average",
-  "reds": "no better than league average",
-  "goals": "no better than league average",
-  "yellows": "no better than league average",
   "sot": "beats league average",
+  "yellows": "no better than league average",
+  "reds": "no better than league average",
+  "ht_goals": "no better than league average",
   "shots": "marginal",
+  "goals": "no better than league average",
   "fouls": "beats league average"
  },
  "diagnostics": [
-  {
-   "div": "B1",
-   "train": 2211,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
-  },
-  {
-   "div": "D1",
-   "train": 2259,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 246
-  },
-  {
-   "div": "D2",
-   "train": 2277,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 246
-  },
   {
    "div": "E0",
    "train": 2810,
@@ -74,102 +29,11 @@
     "fouls",
     "yellows"
    ],
-   "rows": 410
-  },
-  {
-   "div": "E3",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "EC",
-   "train": 0,
-   "skipped": [],
-   "models": [],
-   "error": "only 0 training matches"
-  },
-  {
-   "div": "G1",
-   "train": 1766,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
-  },
-  {
-   "div": "I1",
-   "train": 2810,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 410
-  },
-  {
-   "div": "I2",
-   "train": 2830,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 164
-  },
-  {
-   "div": "N1",
-   "train": 2210,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 410
+   "rows": 82
   },
   {
    "div": "P1",
    "train": 2267,
-   "skipped": [
-    "Estrela v Maritimo (10 eff. matches)"
-   ],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 328
-  },
-  {
-   "div": "SC0",
-   "train": 1652,
    "skipped": [],
    "models": [
     "goals",
@@ -195,7 +59,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 82
   },
   {
    "div": "SP2",
@@ -210,7 +74,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 492
+   "rows": 82
   },
   {
    "div": "T1",
@@ -225,7 +89,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 328
+   "rows": 82
   }
  ]
 }
