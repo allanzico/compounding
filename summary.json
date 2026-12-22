@@ -1,24 +1,39 @@
 {
- "generated": "2026-12-21T12:53:06+00:00",
- "today": "2026-12-21",
- "fixtures": 6,
- "divisions": 5,
- "market_lines": 492,
- "history_matches": 13942,
+ "generated": "2026-12-22T12:35:33+00:00",
+ "today": "2026-12-22",
+ "fixtures": 4,
+ "divisions": 3,
+ "market_lines": 328,
+ "history_matches": 7990,
  "validation": {
-  "corners": "no better than league average",
-  "sot": "beats league average",
-  "yellows": "no better than league average",
-  "reds": "no better than league average",
   "ht_goals": "no better than league average",
-  "shots": "marginal",
+  "corners": "no better than league average",
+  "reds": "no better than league average",
   "goals": "no better than league average",
+  "yellows": "no better than league average",
+  "sot": "beats league average",
+  "shots": "marginal",
   "fouls": "beats league average"
  },
  "diagnostics": [
   {
-   "div": "E0",
-   "train": 2810,
+   "div": "E2",
+   "train": 3943,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 82
+  },
+  {
+   "div": "G1",
+   "train": 1773,
    "skipped": [],
    "models": [
     "goals",
@@ -33,7 +48,7 @@
   },
   {
    "div": "P1",
-   "train": 2267,
+   "train": 2274,
    "skipped": [],
    "models": [
     "goals",
@@ -47,49 +62,25 @@
    "rows": 164
   },
   {
-   "div": "SP1",
-   "train": 2822,
+   "div": "SC1",
+   "train": 0,
    "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
+   "models": [],
+   "error": "only 0 training matches"
   },
   {
-   "div": "SP2",
-   "train": 3432,
+   "div": "SC2",
+   "train": 0,
    "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
+   "models": [],
+   "error": "only 0 training matches"
   },
   {
-   "div": "T1",
-   "train": 2611,
+   "div": "SC3",
+   "train": 0,
    "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 82
+   "models": [],
+   "error": "only 0 training matches"
   }
  ]
 }
