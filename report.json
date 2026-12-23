@@ -1,16 +1,14 @@
 {
-  "run_at": "2026-12-22T12:35:31+00:00",
-  "today": "2026-12-22",
+  "run_at": "2026-12-23T12:11:09+00:00",
+  "today": "2026-12-23",
   "notify": false,
   "errors": [],
   "history_matches": 7990,
   "history_with_closing": 7990,
-  "picks_settled_today": 25,
-  "fixtures_scanned": 4,
+  "picks_settled_today": 0,
+  "fixtures_scanned": 1,
   "divisions_priced": [
-    "E2",
-    "G1",
-    "P1"
+    "G1"
   ],
   "divisions_skipped": {
     "SC1": "only 0 training matches",
@@ -19,10 +17,8 @@
   },
   "fixtures_skipped_thin_ratings": 0,
   "thin_teams": [],
-  "implausible_edges_rejected": 1,
-  "implausible_examples": [
-    "Sp Braga v Academico Viseu (P1) A edge +30%"
-  ],
+  "implausible_edges_rejected": 0,
+  "implausible_examples": [],
   "qualifying_picks": [
     {
       "kickoff": "2026-12-23",
@@ -30,29 +26,16 @@
       "fixture": "Olympiakos v AEK",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6392553094768136,
+      "p_model": 0.6391582603822445,
       "odds_available": 1.95,
       "devigged_market_p": 0.48684210526315796,
-      "edge_pct": 24.654785347978645,
-      "lam": 1.2347443433527736,
-      "mu": 0.9037227767538413
-    },
-    {
-      "kickoff": "2026-12-22",
-      "league": "E2",
-      "fixture": "Mansfield v Leyton Orient",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.513175699257705,
-      "odds_available": 2.2,
-      "devigged_market_p": 0.4285714285714286,
-      "edge_pct": 12.898653836695107,
-      "lam": 1.4917788179583025,
-      "mu": 1.1292015337049754
+      "edge_pct": 24.635860774537676,
+      "lam": 1.2349428071901938,
+      "mu": 0.9038845150031228
     }
   ],
   "running": {
-    "picks_total": 1959,
+    "picks_total": 1960,
     "picks_with_clv": 1827,
     "mean_clv_fair_pct": -6.931,
     "clv_ci95": [
