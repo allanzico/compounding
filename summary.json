@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T12:11:11+00:00",
- "today": "2026-12-23",
- "fixtures": 1,
- "divisions": 1,
- "market_lines": 82,
- "history_matches": 1773,
+ "generated": "2026-12-25T12:04:42+00:00",
+ "today": "2026-12-25",
+ "fixtures": 63,
+ "divisions": 7,
+ "market_lines": 5166,
+ "history_matches": 19886,
  "validation": {
   "ht_goals": "no better than league average",
   "corners": "no better than league average",
@@ -17,8 +17,8 @@
  },
  "diagnostics": [
   {
-   "div": "G1",
-   "train": 1773,
+   "div": "B1",
+   "train": 2220,
    "skipped": [],
    "models": [
     "goals",
@@ -29,7 +29,111 @@
     "fouls",
     "yellows"
    ],
-   "rows": 82
+   "rows": 738
+  },
+  {
+   "div": "E0",
+   "train": 2820,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 820
+  },
+  {
+   "div": "E1",
+   "train": 4128,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 984
+  },
+  {
+   "div": "E2",
+   "train": 3944,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 984
+  },
+  {
+   "div": "E3",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "EC",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "I2",
+   "train": 2840,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 820
+  },
+  {
+   "div": "P1",
+   "train": 2276,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 328
+  },
+  {
+   "div": "SC0",
+   "train": 1658,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 492
   },
   {
    "div": "SC1",
