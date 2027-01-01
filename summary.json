@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-30T12:44:14+00:00",
- "today": "2026-12-30",
- "fixtures": 14,
- "divisions": 3,
- "market_lines": 1148,
- "history_matches": 6774,
+ "generated": "2027-01-01T13:32:51+00:00",
+ "today": "2027-01-01",
+ "fixtures": 93,
+ "divisions": 10,
+ "market_lines": 7626,
+ "history_matches": 29016,
  "validation": {
-  "ht_goals": "no better than league average",
+  "sot": "beats league average",
   "corners": "no better than league average",
+  "shots": "marginal",
   "reds": "no better than league average",
   "goals": "no better than league average",
   "yellows": "no better than league average",
-  "sot": "beats league average",
-  "shots": "marginal",
+  "ht_goals": "no better than league average",
   "fouls": "beats league average"
  },
  "diagnostics": [
   {
    "div": "E0",
-   "train": 2830,
+   "train": 2840,
    "skipped": [],
    "models": [
     "goals",
@@ -29,11 +29,100 @@
     "fouls",
     "yellows"
    ],
-   "rows": 574
+   "rows": 820
+  },
+  {
+   "div": "E1",
+   "train": 4152,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 984
+  },
+  {
+   "div": "E2",
+   "train": 3968,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 984
+  },
+  {
+   "div": "E3",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "EC",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "F1",
+   "train": 2463,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 738
+  },
+  {
+   "div": "F2",
+   "train": 2545,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 738
+  },
+  {
+   "div": "I1",
+   "train": 2820,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 820
   },
   {
    "div": "P1",
-   "train": 2280,
+   "train": 2283,
    "skipped": [],
    "models": [
     "goals",
@@ -44,11 +133,11 @@
     "fouls",
     "yellows"
    ],
-   "rows": 82
+   "rows": 328
   },
   {
    "div": "SC0",
-   "train": 1664,
+   "train": 1670,
    "skipped": [],
    "models": [
     "goals",
@@ -60,6 +149,57 @@
     "yellows"
    ],
    "rows": 492
+  },
+  {
+   "div": "SC1",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "SC2",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "SC3",
+   "train": 0,
+   "skipped": [],
+   "models": [],
+   "error": "only 0 training matches"
+  },
+  {
+   "div": "SP1",
+   "train": 2832,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 820
+  },
+  {
+   "div": "SP2",
+   "train": 3443,
+   "skipped": [],
+   "models": [
+    "goals",
+    "ht_goals",
+    "shots",
+    "sot",
+    "corners",
+    "fouls",
+    "yellows"
+   ],
+   "rows": 902
   }
  ]
 }
