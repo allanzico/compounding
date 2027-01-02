@@ -1,15 +1,14 @@
 {
-  "run_at": "2027-01-01T13:32:44+00:00",
-  "today": "2027-01-01",
+  "run_at": "2027-01-02T12:05:22+00:00",
+  "today": "2027-01-02",
   "notify": false,
   "errors": [],
   "history_matches": 29016,
   "history_with_closing": 29015,
-  "picks_settled_today": 60,
-  "fixtures_scanned": 93,
+  "picks_settled_today": 0,
+  "fixtures_scanned": 71,
   "divisions_priced": [
     "E0",
-    "E1",
     "E2",
     "F1",
     "F2",
@@ -28,16 +27,16 @@
   },
   "fixtures_skipped_thin_ratings": 0,
   "thin_teams": [],
-  "implausible_edges_rejected": 27,
+  "implausible_edges_rejected": 24,
   "implausible_examples": [
-    "Middlesbrough v Preston (E1) A edge +36%",
-    "Swansea v Charlton (E1) A edge +27%",
-    "Reading v Milton Keynes Dons (E2) A edge +32%",
     "Stockport v Burton (E2) D edge +26%",
     "Troyes v Rennes (F1) H edge +31%",
     "Paris FC v Le Havre (F1) A edge +34%",
     "Le Mans v Lyon (F1) H edge +31%",
-    "Lens v Paris SG (F1) H edge +48%"
+    "Lens v Paris SG (F1) H edge +48%",
+    "Monza v Milan (I1) H edge +27%",
+    "Parma v Napoli (I1) H edge +26%",
+    "Parma v Napoli (I1) UNDER edge +29%"
   ],
   "qualifying_picks": [
     {
@@ -46,12 +45,12 @@
       "fixture": "Metz v Nancy",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4088351881514848,
+      "p_model": 0.4088363698621924,
       "odds_available": 3.0,
       "devigged_market_p": 0.2973233094234874,
-      "edge_pct": 22.650556445445424,
-      "lam": 1.4573860804820218,
-      "mu": 1.3103427129555658
+      "edge_pct": 22.65091095865772,
+      "lam": 1.457352215852965,
+      "mu": 1.310294314977302
     },
     {
       "kickoff": "2027-01-03",
@@ -59,12 +58,12 @@
       "fixture": "Como v Lecce",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.2021488078432005,
+      "p_model": 0.20217077288084448,
       "odds_available": 6.0,
       "devigged_market_p": 0.14982608248427073,
-      "edge_pct": 21.289284705920288,
-      "lam": 1.881605056894686,
-      "mu": 0.6659234637914868
+      "edge_pct": 21.30246372850668,
+      "lam": 1.8814660836235346,
+      "mu": 0.6660553694599692
     },
     {
       "kickoff": "2027-01-03",
@@ -72,25 +71,12 @@
       "fixture": "Chelsea v Newcastle",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2863713226048877,
+      "p_model": 0.2863822537429846,
       "odds_available": 4.2,
       "devigged_market_p": 0.2217626089073108,
-      "edge_pct": 20.275955494052834,
-      "lam": 1.7652018573427821,
-      "mu": 1.3761429826231304
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Middlesbrough v Preston",
-      "market": "1x2",
-      "selection": "D",
-      "p_model": 0.20913314423970622,
-      "odds_available": 5.75,
-      "devigged_market_p": 0.15803335027672416,
-      "edge_pct": 20.251557937831066,
-      "lam": 2.0215184818906486,
-      "mu": 0.8695008461863553
+      "edge_pct": 20.280546572053538,
+      "lam": 1.7651319517102655,
+      "mu": 1.376139526752863
     },
     {
       "kickoff": "2027-01-03",
@@ -98,12 +84,12 @@
       "fixture": "Bologna v Juventus",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.2927741517989659,
+      "p_model": 0.29280301003173814,
       "odds_available": 4.1,
       "devigged_market_p": 0.22829411843811812,
-      "edge_pct": 20.037402237575996,
-      "lam": 1.0310520230089932,
-      "mu": 1.3471342287170909
+      "edge_pct": 20.049234113012627,
+      "lam": 1.0311463451153047,
+      "mu": 1.3471168383247456
     },
     {
       "kickoff": "2027-01-02",
@@ -111,38 +97,12 @@
       "fixture": "Stockport v Burton",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.46162628572660835,
+      "p_model": 0.4616357599674049,
       "odds_available": 2.6,
       "devigged_market_p": 0.3627450980392157,
-      "edge_pct": 20.02283428891818,
-      "lam": 2.0496195605973946,
-      "mu": 0.7833937299219641
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Barnsley v Notts County",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5710571743507417,
-      "odds_available": 2.1,
-      "devigged_market_p": 0.4473684210526316,
-      "edge_pct": 19.922006613655753,
-      "lam": 1.0802989177654838,
-      "mu": 1.3145425783969857
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Blackpool v Doncaster",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.3983145356109488,
-      "odds_available": 3.0,
-      "devigged_market_p": 0.3097783273244772,
-      "edge_pct": 19.49436068328465,
-      "lam": 1.3269620674877471,
-      "mu": 1.15588077012922
+      "edge_pct": 20.02529759152527,
+      "lam": 2.049509108221744,
+      "mu": 0.7834640456934059
     },
     {
       "kickoff": "2027-01-03",
@@ -150,12 +110,12 @@
       "fixture": "Santander v Ath Bilbao",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.2642616605905256,
+      "p_model": 0.2642964161326915,
       "odds_available": 4.5,
       "devigged_market_p": 0.20582660536915637,
-      "edge_pct": 18.917747265736516,
-      "lam": 1.4724313297275613,
-      "mu": 2.0865367391988006
+      "edge_pct": 18.93338725971119,
+      "lam": 1.4724118521554892,
+      "mu": 2.0862744400267283
     },
     {
       "kickoff": "2027-01-02",
@@ -163,25 +123,12 @@
       "fixture": "Granada v Almeria",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.56209957982288,
+      "p_model": 0.5620849543939425,
       "odds_available": 2.1,
       "devigged_market_p": 0.4473684210526316,
-      "edge_pct": 18.0409117628048,
-      "lam": 1.5681209428719431,
-      "mu": 1.3669201948436613
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Wrexham v Bolton",
-      "market": "over_under",
-      "selection": "OVER",
-      "p_model": 0.5900528941415568,
-      "odds_available": 2.0,
-      "devigged_market_p": 0.47368421052631576,
-      "edge_pct": 18.010578828311363,
-      "lam": 1.8189710928120242,
-      "mu": 1.2407428249856594
+      "edge_pct": 18.037840422727914,
+      "lam": 1.5680859707830284,
+      "mu": 1.3668912552197159
     },
     {
       "kickoff": "2027-01-03",
@@ -189,12 +136,12 @@
       "fixture": "Cordoba v Andorra",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.2945392382388123,
+      "p_model": 0.2945336325478471,
       "odds_available": 4.0,
       "devigged_market_p": 0.22540249863390224,
-      "edge_pct": 17.815695295524915,
-      "lam": 1.9010883182740164,
-      "mu": 1.4609311486268546
+      "edge_pct": 17.813453019138837,
+      "lam": 1.9009977651562102,
+      "mu": 1.460841607595521
     },
     {
       "kickoff": "2027-01-03",
@@ -202,12 +149,12 @@
       "fixture": "Paris FC v Le Havre",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.47028118174578537,
+      "p_model": 0.4702827213556514,
       "odds_available": 2.5,
       "devigged_market_p": 0.3796526054590571,
-      "edge_pct": 17.570295436446347,
-      "lam": 1.9714941747914108,
-      "mu": 0.8250504868965595
+      "edge_pct": 17.570680338912847,
+      "lam": 1.971385157794179,
+      "mu": 0.825153044241103
     },
     {
       "kickoff": "2027-01-02",
@@ -215,12 +162,12 @@
       "fixture": "Falkirk v Hibernian",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.36692466667530405,
+      "p_model": 0.36693565323414185,
       "odds_available": 3.2,
       "devigged_market_p": 0.2927244442294599,
-      "edge_pct": 17.415893336097298,
-      "lam": 1.3201114612178486,
-      "mu": 1.352218099187005
+      "edge_pct": 17.419409034925405,
+      "lam": 1.3201527747137052,
+      "mu": 1.3522186672251766
     },
     {
       "kickoff": "2027-01-04",
@@ -228,12 +175,12 @@
       "fixture": "Annecy v St Etienne",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.26072750329301686,
+      "p_model": 0.2607647948051231,
       "odds_available": 4.5,
       "devigged_market_p": 0.18840460327112143,
-      "edge_pct": 17.32737648185758,
-      "lam": 1.1333797711140678,
-      "mu": 1.6696151003651312
+      "edge_pct": 17.344157662305392,
+      "lam": 1.1334676450029855,
+      "mu": 1.6695111067021586
     },
     {
       "kickoff": "2027-01-02",
@@ -241,25 +188,12 @@
       "fixture": "Toulouse v Angers",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5094349399337346,
+      "p_model": 0.5094249695077341,
       "odds_available": 2.3,
       "devigged_market_p": 0.413265306122449,
-      "edge_pct": 17.170036184758942,
-      "lam": 1.839185008588572,
-      "mu": 0.7968028639221617
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Swansea v Charlton",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.5306560895807194,
-      "odds_available": 2.2,
-      "devigged_market_p": 0.43152454780361754,
-      "edge_pct": 16.744339707758282,
-      "lam": 1.6039969160006433,
-      "mu": 0.94756876516111
+      "edge_pct": 17.167742986778833,
+      "lam": 1.8391200199853912,
+      "mu": 0.7969079045413253
     },
     {
       "kickoff": "2027-01-02",
@@ -267,12 +201,12 @@
       "fixture": "Fiorentina v Lazio",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3219547515999975,
+      "p_model": 0.3219719319901223,
       "odds_available": 3.6,
       "devigged_market_p": 0.2595739601017027,
-      "edge_pct": 15.903710575999085,
-      "lam": 1.2551716686879553,
-      "mu": 1.5087275328202372
+      "edge_pct": 15.909895516444038,
+      "lam": 1.255202783800004,
+      "mu": 1.508676120096454
     },
     {
       "kickoff": "2027-01-02",
@@ -280,12 +214,12 @@
       "fixture": "Montpellier v Guingamp",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5911429953118477,
+      "p_model": 0.5911230248262984,
       "odds_available": 1.95,
       "devigged_market_p": 0.48684210526315796,
-      "edge_pct": 15.27288408581029,
-      "lam": 1.397772076770978,
-      "mu": 0.9207131856125331
+      "edge_pct": 15.268989841128189,
+      "lam": 1.397761040148068,
+      "mu": 0.9207997170641457
     },
     {
       "kickoff": "2027-01-02",
@@ -293,12 +227,12 @@
       "fixture": "Hearts v Kilmarnock",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.14354487115844436,
+      "p_model": 0.14357032515501456,
       "odds_available": 8.0,
       "devigged_market_p": 0.10648035723707354,
-      "edge_pct": 14.835896926755488,
-      "lam": 2.499536226417682,
-      "mu": 1.0567270904341228
+      "edge_pct": 14.856260124011644,
+      "lam": 2.499353072704029,
+      "mu": 1.0567743627806292
     },
     {
       "kickoff": "2027-01-02",
@@ -306,12 +240,12 @@
       "fixture": "Plymouth v Luton",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.3100790567497928,
+      "p_model": 0.3100883094740776,
       "odds_available": 3.7,
       "devigged_market_p": 0.24937146868716534,
-      "edge_pct": 14.72925099742335,
-      "lam": 1.4137829030777165,
-      "mu": 1.724598879604306
+      "edge_pct": 14.732674505408717,
+      "lam": 1.4137776578875798,
+      "mu": 1.7245413335804607
     },
     {
       "kickoff": "2027-01-02",
@@ -319,12 +253,12 @@
       "fixture": "Sunderland v Hull",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.28609742463613996,
+      "p_model": 0.28611467457251444,
       "odds_available": 4.0,
       "devigged_market_p": 0.23364913422711434,
-      "edge_pct": 14.438969854455985,
-      "lam": 1.2822941035689999,
-      "mu": 1.0507425714196161
+      "edge_pct": 14.445869829005776,
+      "lam": 1.2823262743886308,
+      "mu": 1.0508233558185671
     },
     {
       "kickoff": "2027-01-03",
@@ -332,38 +266,12 @@
       "fixture": "Lille v Strasbourg",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.27245380091103594,
+      "p_model": 0.2724661031688929,
       "odds_available": 4.2,
       "devigged_market_p": 0.2210758001731685,
-      "edge_pct": 14.430596382635109,
-      "lam": 1.568217435019887,
-      "mu": 1.1257933975011072
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Wigan v Bradford",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.679957262007845,
-      "odds_available": 1.67,
-      "devigged_market_p": 0.5628272251308901,
-      "edge_pct": 13.552862755310112,
-      "lam": 0.88070723850255,
-      "mu": 1.1071715128345234
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Wycombe v Leicester",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.3659489982459165,
-      "odds_available": 3.1,
-      "devigged_market_p": 0.2987270606739834,
-      "edge_pct": 13.444189456234113,
-      "lam": 1.5374180107955677,
-      "mu": 1.5781335019063174
+      "edge_pct": 14.435763330935035,
+      "lam": 1.5682122947892252,
+      "mu": 1.1258399605030271
     },
     {
       "kickoff": "2027-01-02",
@@ -371,12 +279,12 @@
       "fixture": "Arsenal v Ipswich",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.14164055014721993,
+      "p_model": 0.14167803863248882,
       "odds_available": 8.0,
       "devigged_market_p": 0.1118357175218459,
-      "edge_pct": 13.312440117775948,
-      "lam": 2.714020895616378,
-      "mu": 0.6111364328530621
+      "edge_pct": 13.342430905991055,
+      "lam": 2.7137497229984513,
+      "mu": 0.6112901090704081
     },
     {
       "kickoff": "2027-01-03",
@@ -384,12 +292,12 @@
       "fixture": "Malaga v Elche",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.418175061468615,
+      "p_model": 0.4181322168752487,
       "odds_available": 2.7,
       "devigged_market_p": 0.35123137516516584,
-      "edge_pct": 12.907266596526057,
-      "lam": 1.295352061875743,
-      "mu": 1.52714226303938
+      "edge_pct": 12.895698556317159,
+      "lam": 1.2954592987716869,
+      "mu": 1.5270595557845368
     },
     {
       "kickoff": "2027-01-03",
@@ -397,12 +305,12 @@
       "fixture": "Guimaraes v Rio Ave",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5359073295135257,
+      "p_model": 0.5359046583910337,
       "odds_available": 2.1,
       "devigged_market_p": 0.4473684210526316,
-      "edge_pct": 12.540539197840396,
-      "lam": 1.697185814394978,
-      "mu": 0.8337348134708983
+      "edge_pct": 12.53997826211708,
+      "lam": 1.697117139037387,
+      "mu": 0.8338139666633176
     },
     {
       "kickoff": "2027-01-02",
@@ -410,12 +318,12 @@
       "fixture": "Cambridge v Mansfield",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.3618079286974781,
+      "p_model": 0.36179576505338784,
       "odds_available": 3.1,
       "devigged_market_p": 0.2994234570693443,
-      "edge_pct": 12.160457896218201,
-      "lam": 1.3122200554714336,
-      "mu": 1.3137999608114972
+      "edge_pct": 12.156687166550228,
+      "lam": 1.3122425118463201,
+      "mu": 1.3137681628476396
     },
     {
       "kickoff": "2027-01-02",
@@ -423,25 +331,12 @@
       "fixture": "Brest v Marseille",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.4146053962149596,
+      "p_model": 0.41460501587892573,
       "odds_available": 2.7,
       "devigged_market_p": 0.35133915510295055,
-      "edge_pct": 11.943456978039112,
-      "lam": 1.7846420529466478,
-      "mu": 1.6517018876729548
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Bromley v Stevenage",
-      "market": "over_under",
-      "selection": "UNDER",
-      "p_model": 0.6466502978806131,
-      "odds_available": 1.73,
-      "devigged_market_p": 0.5459317585301837,
-      "edge_pct": 11.87050153334608,
-      "lam": 0.8791275978809753,
-      "mu": 1.231915875795292
+      "edge_pct": 11.943354287309948,
+      "lam": 1.7845732926994375,
+      "mu": 1.6516236538986564
     },
     {
       "kickoff": "2027-01-03",
@@ -449,25 +344,12 @@
       "fixture": "Man City v Tottenham",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.46922948121763586,
+      "p_model": 0.46923106685553184,
       "odds_available": 2.38,
       "devigged_market_p": 0.39746835443037976,
-      "edge_pct": 11.676616529797323,
-      "lam": 1.8990446982281783,
-      "mu": 0.901906115194742
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E2",
-      "fixture": "Sheffield Weds v Huddersfield",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.34868931790768853,
-      "odds_available": 3.2,
-      "devigged_market_p": 0.2873438197633576,
-      "edge_pct": 11.580581730460327,
-      "lam": 1.457418466442795,
-      "mu": 1.5670649699572636
+      "edge_pct": 11.676993911616584,
+      "lam": 1.898965419968196,
+      "mu": 0.9019787359142151
     },
     {
       "kickoff": "2027-01-03",
@@ -475,12 +357,12 @@
       "fixture": "St Mirren v Aberdeen",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5296861097256933,
+      "p_model": 0.5296660650116376,
       "odds_available": 2.1,
       "devigged_market_p": 0.4516971279373368,
-      "edge_pct": 11.234083042395593,
-      "lam": 1.305401025156978,
-      "mu": 1.2499866936926478
+      "edge_pct": 11.2298736524439,
+      "lam": 1.305459309136971,
+      "mu": 1.25000746147597
     },
     {
       "kickoff": "2027-01-03",
@@ -488,12 +370,12 @@
       "fixture": "Mallorca v Sp Gijon",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6639149941073208,
+      "p_model": 0.6638637782471213,
       "odds_available": 1.67,
       "devigged_market_p": 0.5628272251308901,
-      "edge_pct": 10.873804015922573,
-      "lam": 1.2002584866569885,
-      "mu": 0.8468977381653573
+      "edge_pct": 10.865250967269247,
+      "lam": 1.2003327639272017,
+      "mu": 0.8470127834239184
     },
     {
       "kickoff": "2027-01-02",
@@ -501,12 +383,12 @@
       "fixture": "Liverpool v Coventry",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.09225073054360117,
+      "p_model": 0.0922890127952452,
       "odds_available": 12.0,
       "devigged_market_p": 0.07185268862138902,
-      "edge_pct": 10.700876652321401,
-      "lam": 2.772449349458022,
-      "mu": 0.9412094452953091
+      "edge_pct": 10.746815354294249,
+      "lam": 2.7720867184314644,
+      "mu": 0.9413136925616069
     },
     {
       "kickoff": "2027-01-03",
@@ -514,12 +396,12 @@
       "fixture": "Las Palmas v Tenerife",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.639187777490728,
+      "p_model": 0.6391431645583714,
       "odds_available": 1.73,
       "devigged_market_p": 0.5459317585301837,
-      "edge_pct": 10.579485505895935,
-      "lam": 1.3204856383831038,
-      "mu": 0.8182323064446644
+      "edge_pct": 10.571767468598248,
+      "lam": 1.3205540405323228,
+      "mu": 0.8183294888859386
     },
     {
       "kickoff": "2027-01-02",
@@ -527,12 +409,12 @@
       "fixture": "Troyes v Rennes",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.679756201198193,
+      "p_model": 0.6797335228674768,
       "odds_available": 1.62,
       "devigged_market_p": 0.586734693877551,
-      "edge_pct": 10.12050459410727,
-      "lam": 1.6558334668613732,
-      "mu": 1.8474405340696765
+      "edge_pct": 10.116830704531242,
+      "lam": 1.655851683771629,
+      "mu": 1.8472995313637133
     },
     {
       "kickoff": "2027-01-03",
@@ -540,12 +422,12 @@
       "fixture": "Villarreal v Sevilla",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.5778456744898466,
+      "p_model": 0.577821716736989,
       "odds_available": 1.9,
       "devigged_market_p": 0.5077178610094712,
-      "edge_pct": 9.790678153070843,
-      "lam": 1.9794868243470305,
-      "mu": 1.0658808306887193
+      "edge_pct": 9.7861261800279,
+      "lam": 1.9794157245028412,
+      "mu": 1.065920071270891
     },
     {
       "kickoff": "2027-01-03",
@@ -553,12 +435,12 @@
       "fixture": "Parma v Napoli",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.2303831244219392,
+      "p_model": 0.2303977523298144,
       "odds_available": 4.75,
       "devigged_market_p": 0.1955123339335389,
-      "edge_pct": 9.43198410042112,
-      "lam": 0.6849850644049412,
-      "mu": 1.6521594529413706
+      "edge_pct": 9.438932356661844,
+      "lam": 0.6851380593244816,
+      "mu": 1.6520717584123652
     },
     {
       "kickoff": "2027-01-02",
@@ -566,12 +448,12 @@
       "fixture": "Vallecano v Ath Madrid",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.27023998704553853,
+      "p_model": 0.2702405731628456,
       "odds_available": 4.0,
       "devigged_market_p": 0.23489570677886545,
-      "edge_pct": 8.095994818215413,
-      "lam": 1.1130329996104182,
-      "mu": 1.5677396293650632
+      "edge_pct": 8.096229265138245,
+      "lam": 1.1131300493052554,
+      "mu": 1.5676905514733035
     },
     {
       "kickoff": "2027-01-04",
@@ -579,12 +461,12 @@
       "fixture": "Eldense v Ceuta",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.5686315781095082,
+      "p_model": 0.5686190705896582,
       "odds_available": 1.9,
       "devigged_market_p": 0.5,
-      "edge_pct": 8.039999840806544,
-      "lam": 1.9617353229157948,
-      "mu": 1.0019928160499671
+      "edge_pct": 8.037623412035067,
+      "lam": 1.9616366200245567,
+      "mu": 1.0020363497515263
     },
     {
       "kickoff": "2027-01-03",
@@ -592,12 +474,12 @@
       "fixture": "Lens v Paris SG",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.3916561910216111,
+      "p_model": 0.3916474336735378,
       "odds_available": 2.75,
       "devigged_market_p": 0.3436754176610979,
-      "edge_pct": 7.705452530943058,
-      "lam": 1.3320196403632256,
-      "mu": 1.8122554957636152
+      "edge_pct": 7.703044260222902,
+      "lam": 1.33212128610308,
+      "mu": 1.8121949542902636
     },
     {
       "kickoff": "2027-01-02",
@@ -605,12 +487,12 @@
       "fixture": "Dundee v Dundee United",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.37104939293309575,
+      "p_model": 0.3710605180847571,
       "odds_available": 2.9,
       "devigged_market_p": 0.32264074830218115,
-      "edge_pct": 7.604323950597758,
-      "lam": 1.4019895093777524,
-      "mu": 1.4354693962640874
+      "edge_pct": 7.607550244579553,
+      "lam": 1.4020246563490522,
+      "mu": 1.4354595737240048
     },
     {
       "kickoff": "2027-01-02",
@@ -618,12 +500,12 @@
       "fixture": "Eibar v Sociedad B",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5163101157751564,
+      "p_model": 0.5163135345927123,
       "odds_available": 2.08,
       "devigged_market_p": 0.4540682414698162,
-      "edge_pct": 7.3925040812325316,
-      "lam": 1.807892330624506,
-      "mu": 0.8005652040798946
+      "edge_pct": 7.393215195284175,
+      "lam": 1.8077978966160215,
+      "mu": 0.8006459897652694
     },
     {
       "kickoff": "2027-01-02",
@@ -631,38 +513,12 @@
       "fixture": "Clermont v Pau FC",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.34502072114894194,
+      "p_model": 0.34504785267765414,
       "odds_available": 3.1,
       "devigged_market_p": 0.2870810015660369,
-      "edge_pct": 6.956423556172009,
-      "lam": 1.3312220624918119,
-      "mu": 1.4684308924900098
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "West Brom v Stoke",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.4838906205673968,
-      "odds_available": 2.2,
-      "devigged_market_p": 0.4326502572509451,
-      "edge_pct": 6.455936524827299,
-      "lam": 1.440160910858329,
-      "mu": 0.9420425531841419
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Southampton v Cardiff",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.5566253461698158,
-      "odds_available": 1.91,
-      "devigged_market_p": 0.5004861884692334,
-      "edge_pct": 6.315441118434828,
-      "lam": 2.4534716022288574,
-      "mu": 1.6343298097283807
+      "edge_pct": 6.964834330072778,
+      "lam": 1.3312705562659741,
+      "mu": 1.468350149000186
     },
     {
       "kickoff": "2027-01-03",
@@ -670,25 +526,12 @@
       "fixture": "Inter v Sassuolo",
       "market": "over_under",
       "selection": "OVER",
-      "p_model": 0.7976236940242822,
+      "p_model": 0.7975717017523783,
       "odds_available": 1.33,
       "devigged_market_p": 0.7188160676532769,
-      "edge_pct": 6.08395130522954,
-      "lam": 3.176215596222766,
-      "mu": 1.084913451077652
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Millwall v Wolves",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.31185792870945805,
-      "odds_available": 3.4,
-      "devigged_market_p": 0.2725857325687401,
-      "edge_pct": 6.0316957612157385,
-      "lam": 1.1491351322887562,
-      "mu": 1.3695316811797422
+      "edge_pct": 6.077036333066332,
+      "lam": 3.175767878844469,
+      "mu": 1.0849545723734861
     },
     {
       "kickoff": "2027-01-02",
@@ -696,12 +539,12 @@
       "fixture": "Motherwell v St Johnstone",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.5430674686905038,
+      "p_model": 0.5430436896361496,
       "odds_available": 1.95,
       "devigged_market_p": 0.4874246574331556,
-      "edge_pct": 5.898156394648235,
-      "lam": 1.7840770795268641,
-      "mu": 1.0770563183166961
+      "edge_pct": 5.89351947904917,
+      "lam": 1.784024594669419,
+      "mu": 1.0771069826436943
     },
     {
       "kickoff": "2027-01-02",
@@ -709,25 +552,12 @@
       "fixture": "Grenoble v Sochaux",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.6918065176234867,
+      "p_model": 0.6917365641132267,
       "odds_available": 1.53,
       "devigged_market_p": 0.6106870229007634,
-      "edge_pct": 5.84639719639346,
-      "lam": 1.0422672922484095,
-      "mu": 0.9018194011839523
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Birmingham v Portsmouth",
-      "market": "1x2",
-      "selection": "A",
-      "p_model": 0.234780395474234,
-      "odds_available": 4.5,
-      "devigged_market_p": 0.20314939554042113,
-      "edge_pct": 5.651177963405285,
-      "lam": 1.6401639467927966,
-      "mu": 1.0264482615563826
+      "edge_pct": 5.835694309323691,
+      "lam": 1.0423558068277785,
+      "mu": 0.9019895368172779
     },
     {
       "kickoff": "2027-01-03",
@@ -735,12 +565,12 @@
       "fixture": "Udinese v Atalanta",
       "market": "1x2",
       "selection": "A",
-      "p_model": 0.5027885270973008,
+      "p_model": 0.5027490429651914,
       "odds_available": 2.1,
       "devigged_market_p": 0.4586657159613357,
-      "edge_pct": 5.585590690433184,
-      "lam": 1.2233043365109662,
-      "mu": 1.7499913900571142
+      "edge_pct": 5.577299022690196,
+      "lam": 1.2233410219959178,
+      "mu": 1.7498579616410146
     },
     {
       "kickoff": "2027-01-02",
@@ -748,25 +578,12 @@
       "fixture": "Sociedad v Osasuna",
       "market": "1x2",
       "selection": "D",
-      "p_model": 0.24291687415370886,
+      "p_model": 0.242921339632584,
       "odds_available": 4.33,
       "devigged_market_p": 0.21392247246923787,
-      "edge_pct": 5.183006508555943,
-      "lam": 1.8584539450294901,
-      "mu": 1.2668319055147446
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Burnley v Sheffield United",
-      "market": "over_under",
-      "selection": "OVER",
-      "p_model": 0.5481859928568511,
-      "odds_available": 1.91,
-      "devigged_market_p": 0.5,
-      "edge_pct": 4.703524635658551,
-      "lam": 1.3276087224946698,
-      "mu": 1.5472037353472894
+      "edge_pct": 5.1849400609088825,
+      "lam": 1.8583766596393567,
+      "mu": 1.2668538606955917
     },
     {
       "kickoff": "2027-01-02",
@@ -774,25 +591,12 @@
       "fixture": "Dunkerque v Boulogne",
       "market": "1x2",
       "selection": "H",
-      "p_model": 0.45459810057322086,
+      "p_model": 0.45458452142781575,
       "odds_available": 2.3,
       "devigged_market_p": 0.39539787303202606,
-      "edge_pct": 4.557563131840792,
-      "lam": 1.5290121209979983,
-      "mu": 1.1841517499866134
-    },
-    {
-      "kickoff": "2027-01-01",
-      "league": "E1",
-      "fixture": "Bristol City v West Ham",
-      "market": "1x2",
-      "selection": "H",
-      "p_model": 0.19874984975562876,
-      "odds_available": 5.25,
-      "devigged_market_p": 0.17299748678054874,
-      "edge_pct": 4.343671121705106,
-      "lam": 1.0324924444924628,
-      "mu": 1.9101283293514797
+      "edge_pct": 4.554439928397613,
+      "lam": 1.528964158396992,
+      "mu": 1.184156007375841
     },
     {
       "kickoff": "2027-01-02",
@@ -800,16 +604,16 @@
       "fixture": "Dijon v Nantes",
       "market": "over_under",
       "selection": "UNDER",
-      "p_model": 0.5623309384198218,
+      "p_model": 0.5623139236706081,
       "odds_available": 1.85,
       "devigged_market_p": 0.513157894736842,
-      "edge_pct": 4.031223607667056,
-      "lam": 1.2492196561173898,
-      "mu": 1.179087124418348
+      "edge_pct": 4.028075879062487,
+      "lam": 1.2492864630386395,
+      "mu": 1.179085758781477
     }
   ],
   "running": {
-    "picks_total": 2153,
+    "picks_total": 2197,
     "picks_with_clv": 2029,
     "mean_clv_fair_pct": -6.966,
     "clv_ci95": [

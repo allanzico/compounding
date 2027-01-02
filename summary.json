@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T13:32:51+00:00",
- "today": "2027-01-01",
- "fixtures": 93,
- "divisions": 10,
- "market_lines": 7626,
- "history_matches": 29016,
+ "generated": "2027-01-02T12:05:27+00:00",
+ "today": "2027-01-02",
+ "fixtures": 71,
+ "divisions": 9,
+ "market_lines": 5822,
+ "history_matches": 24864,
  "validation": {
   "sot": "beats league average",
   "corners": "no better than league average",
@@ -29,22 +29,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 820
-  },
-  {
-   "div": "E1",
-   "train": 4152,
-   "skipped": [],
-   "models": [
-    "goals",
-    "ht_goals",
-    "shots",
-    "sot",
-    "corners",
-    "fouls",
-    "yellows"
-   ],
-   "rows": 984
+   "rows": 738
   },
   {
    "div": "E2",
@@ -59,7 +44,7 @@
     "fouls",
     "yellows"
    ],
-   "rows": 984
+   "rows": 246
   },
   {
    "div": "E3",
